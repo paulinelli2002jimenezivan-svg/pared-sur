@@ -74,6 +74,10 @@ Incluso en los Juegos Olímpicos de Invierno de Calgary 1988, cuando el Comité 
 
 En 1989, ya con los catorce ochomiles en el bolsillo, Kukuczka no tenía nada más que demostrarle a nadie. Sin embargo, seguía teniendo una obsesión sin resolver: la Cara Sur del Lhotse. Era un murallón vertical de más de tres kilómetros de roca negra y hielo colgante, considerado por la élite mundial como el mayor problema técnico sin resolver en el Himalaya.
 
+![La Cara Sur del Lhotse, en el Himalaya de Nepal](/fotos/lhotse-cara-sur.jpg)
+
+*La Cara Sur del Lhotse: más de tres kilómetros de roca y hielo. En 1989 era el gran problema sin resolver del Himalaya.*
+
 En octubre de 1989, regresó a Nepal con un equipo polaco. El 24 de octubre, Kukuczka y Ryszard Pawłowski se encontraban escalando por encima de los 8.200 metros, en una travesía delicada sobre roca quebradiza y verglás. Para aligerar peso, llevaban una cuerda usada de apenas 6 milímetros de diámetro que habían comprado en un mercado de segunda mano en Katmandú.
 
 Kukuczka iba de primero. A unos 8.200 metros, intentó superar un tramo difícil, perdió el equilibrio y cayó al vacío. Pawłowski se lanzó en posición de detención en la nieve y sintió el tirón brutal en el arnés. La cuerda delgada no soportó la fuerza de impacto contra un filo de roca y se cortó limpiamente.
@@ -83,6 +87,10 @@ Jerzy Kukuczka cayó más de dos mil metros hacia la base de la pared sur, en la
 ## VII. El legado que el viento no borra
 
 Más de tres décadas después de su muerte, en una época donde las expediciones comerciales suben por el Everest en fila india guiadas por cuerdas fijas, oxígeno embotellado y pronósticos meteorológicos satelitales en tiempo real, la figura de Jerzy Kukuczka se vuelve todavía más gigante.
+
+![Estampilla del correo polaco con el retrato de Jerzy Kukuczka](/fotos/kukuczka-estampilla-polonia.jpg)
+
+*Estampilla emitida por el correo de Polonia en homenaje a Jerzy Kukuczka. Fuente: Poczta Polska.*
 
 No dejó un imperio comercial ni un séquito de seguidores en redes sociales. Dejó algo infinitamente más duradero: una ética del esfuerzo puro. Demostró que las excusas se congelan antes que los sueños, que la falta de recursos nunca debe ser un límite para la ambición y que el verdadero valor de una cumbre no está en el número que marca el altímetro, sino en la forma en que elegimos subirla.
 
