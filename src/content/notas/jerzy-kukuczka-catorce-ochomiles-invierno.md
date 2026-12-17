@@ -76,7 +76,7 @@ En 1989, ya con los catorce ochomiles en el bolsillo, Kukuczka no tenía nada m�
 
 ![La Cara Sur del Lhotse, en el Himalaya de Nepal](/fotos/lhotse-cara-sur.jpg)
 
-*La Cara Sur del Lhotse: más de tres kilómetros de roca y hielo. En 1989 era el gran problema sin resolver del Himalaya.*
+*La Cara Sur del Lhotse vista desde el Chukhung Ri: más de tres kilómetros de roca y hielo. En 1989 era el gran problema sin resolver del Himalaya. Foto: Uwe Gille / Wikimedia Commons (licencia GFDL).*
 
 En octubre de 1989, regresó a Nepal con un equipo polaco. El 24 de octubre, Kukuczka y Ryszard Pawłowski se encontraban escalando por encima de los 8.200 metros, en una travesía delicada sobre roca quebradiza y verglás. Para aligerar peso, llevaban una cuerda usada de apenas 6 milímetros de diámetro que habían comprado en un mercado de segunda mano en Katmandú.
 
