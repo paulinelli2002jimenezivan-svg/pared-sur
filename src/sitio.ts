@@ -25,11 +25,11 @@ export const SITIO = {
   formularioNewsletter: '',
 
   // Foto grande de la portada (guardala en public/fotos/). Vacío = dibujo de montañas.
-  fotoPortada: '',
+  fotoPortada: '/fotos/portada-ascenso.jpg',
 
   // Montañas recortadas (PNG/WebP con fondo transparente) para la portada en versión clara.
   // Si está cargada, tiene prioridad sobre fotoPortada.
-  siluetaPortada: '/fotos/portada-montanas.webp',
+  siluetaPortada: '',
 
   notasPorPagina: 9,
 };
