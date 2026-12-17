@@ -177,3 +177,12 @@ figcaption{font-size:13px;color:var(--ink2);margin-top:8px;line-height:1.5}
   .intro{padding-top:44px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Tablas dentro de las notas */
+.prose table{display:block;overflow-x:auto;width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;margin:8px 0 32px}
+.prose th:nth-child(-n+4),.prose td:nth-child(-n+4){white-space:nowrap}
+.prose td:last-child{min-width:220px}
+@media (min-width:700px){.prose table{display:table}}
+.prose th{text-align:left;font-weight:500;color:var(--ink2);font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:10px 12px 10px 0;border-bottom:1.5px solid var(--accent)}
+.prose td{padding:10px 12px 10px 0;border-bottom:0.5px solid var(--line);vertical-align:top}
+.prose td:first-child{color:var(--accent);font-weight:500}

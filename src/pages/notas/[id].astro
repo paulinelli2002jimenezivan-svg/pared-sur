@@ -16,7 +16,9 @@ const d = nota.data;
 const { Content } = await render(nota);
 const sec = seccion(d.seccion);
 const minutos = minutosDeLectura(nota.body);
-const iniciales = d.autor.split(' ').map((p) => p[0]).join('').slice(0, 2).toUpperCase();
+const esRedaccion = d.autor.toLowerCase().startsWith('redacción');
+const iniciales = esRedaccion ? 'PS' : d.autor.split(' ').map((p) => p[0]).join('').slice(0, 2).toUpperCase();
+const bio = d.autor === SITIO.autor ? SITIO.autorBio : esRedaccion ? SITIO.descripcion : 'Colaboración para Pared Sur.';
 const otras = todas.filter((n) => n.id !== nota.id);
 const relacionadas = [...otras.filter((n) => n.data.seccion === d.seccion), ...otras.filter((n) => n.data.seccion !== d.seccion)].slice(0, 3);
 const url = new URL(Astro.url.pathname, Astro.site).href;
@@ -45,7 +47,7 @@ const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${d.titulo} ${url}`)
           <a href={whatsapp} target="_blank" rel="noopener">WhatsApp</a>
           <button type="button" data-copiar={url}>Copiar link</button>
         </div>
-        <div class="author"><div class="avatar" aria-hidden="true">{iniciales}</div><p><b>{d.autor}</b><br>{d.autor === SITIO.autor ? SITIO.autorBio : 'Colaboración para Pared Sur.'}</p></div>
+        <div class="author"><div class="avatar" aria-hidden="true">{iniciales}</div><p><b>{d.autor}</b><br>{bio}</p></div>
       </div>
     </article>
 
