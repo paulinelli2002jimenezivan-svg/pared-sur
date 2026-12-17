@@ -9,7 +9,7 @@ const notas = defineCollection({
     bajada: z.string(),
     seccion: z.enum(['cronicas', 'cultura', 'historia', 'expediciones', 'editorial']),
     fecha: z.coerce.date(),
-    autor: z.string().default('Iván Soria'),
+    autor: z.string().default('Iván Paulinelli Jimenez'),
     portada: z.string().optional(),
     epigrafe: z.string().optional(),
     destacada: z.boolean().default(false),

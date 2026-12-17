@@ -10,9 +10,9 @@ titulo: "Título de la nota"
 bajada: "La bajada resume la historia en dos o tres líneas."
 seccion: cronicas            # cronicas · cultura · historia · expediciones
 fecha: 2026-12-17            # año-mes-día
-autor: "Iván Soria"
+autor: "Iván Paulinelli Jimenez"
 portada: /fotos/nombre-de-la-foto.jpg   # guardá la foto en public/fotos/ (o borrá esta línea)
-epigrafe: "Lugar de la foto. Foto: Iván Soria."
+epigrafe: "Lugar de la foto. Foto: Iván Paulinelli Jimenez."
 destacada: false             # true = aparece grande en la portada
 borrador: false              # true = no se publica todavía
 ---
@@ -33,7 +33,7 @@ Para una foto dentro de la nota:
 
 ![Descripción de la foto](/fotos/otra-foto.jpg)
 
-*Epígrafe de la foto. Foto: Iván Soria.*
+*Epígrafe de la foto. Foto: Iván Paulinelli Jimenez.*
 
 ## El cierre
 

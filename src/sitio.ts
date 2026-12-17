@@ -7,7 +7,7 @@ export const SITIO = {
   nombre: 'Pared Sur',
   bajada: 'Crónicas, cultura e historias de montañas',
   descripcion: 'Revista digital independiente de periodismo de montaña.',
-  autor: 'Iván Soria',
+  autor: 'Iván Paulinelli Jimenez',
   autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
   autorFoto: '/fotos/ivan-soria.jpg',
 
