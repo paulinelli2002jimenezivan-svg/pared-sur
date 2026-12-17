@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITIO } from '../sitio';
+
+// Si hay formulario de Formspree configurado, manda los mensajes ahí.
+// Si no, el formulario abre el programa de correo del lector.
+const accion = SITIO.formularioContacto || `mailto:${SITIO.correo}`;
+const metodo = SITIO.formularioContacto ? 'post' : 'get';
+const tipo = SITIO.formularioContacto ? undefined : 'text/plain';
+---
+<Base titulo="Contacto" descripcion="Escribile a Pared Sur para proponer una nota, colaborar o hacer una consulta.">
+  <main class="wrap">
+    <div class="intro"><h1 class="big">Contacto</h1><p class="lede">Escribinos para proponer una nota, colaborar o hacer una consulta.</p></div>
+    <div class="contact">
+      <form action={accion} method={metodo} enctype={tipo}>
+        <label for="n">Nombre</label><input id="n" name="nombre" type="text" autocomplete="name" required>
+        <label for="c">Correo electrónico</label><input id="c" name="correo" type="email" autocomplete="email" required>
+        <label for="m">Mensaje</label><textarea id="m" name="mensaje" required></textarea>
+        <button class="btn" type="submit">Enviar mensaje</button>
+      </form>
+      <div class="info">
+        <h2>Por correo</h2><p><a href={`mailto:${SITIO.correo}`}>{SITIO.correo}</a></p>
+        <h2>En redes</h2><p><a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a><br><a href={SITIO.youtube} target="_blank" rel="noopener">YouTube</a></p>
+        <h2>Qué podés mandarnos</h2><p>Propuestas de notas, historias de montaña, colaboraciones con fotos o videos, y consultas de prensa.</p>
+      </div>
+    </div>
+  </main>
+</Base>

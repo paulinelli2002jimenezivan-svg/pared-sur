@@ -1,0 +1,40 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../layouts/Base.astro';
+import Destacada from '../../components/Destacada.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import { SITIO, SECCIONES } from '../../sitio';
+import { notasPublicadas } from '../../notas';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const notas = await notasPublicadas();
+  return SECCIONES.flatMap((s) => {
+    const deLaSeccion = notas.filter((n) => n.data.seccion === s.slug);
+    return paginate(deLaSeccion, { params: { seccion: s.slug }, props: { sec: s, total: deLaSeccion.length }, pageSize: SITIO.notasPorPagina });
+  });
+}) satisfies GetStaticPaths;
+
+const { page, sec, total } = Astro.props;
+const [primera, ...resto] = page.currentPage === 1 ? page.data : [undefined, ...page.data];
+const paginas = Array.from({ length: page.lastPage }, (_, i) => i + 1);
+const urlPagina = (n: number) => (n === 1 ? `/${sec.slug}` : `/${sec.slug}/${n}`);
+---
+<Base titulo={page.currentPage > 1 ? `${sec.nombre} (página ${page.currentPage})` : sec.nombre} descripcion={sec.larga} actual={sec.slug}>
+  <main class="wrap">
+    <div class="sec-head"><h1>{sec.nombre}</h1><p>{sec.larga}</p><span class="count">{total === 1 ? '1 nota' : `${total} notas`}</span></div>
+
+    {total === 0 && <p class="empty">Todavía no hay notas en esta sección. Muy pronto.</p>}
+
+    {primera && <div class="sec-feat"><Destacada nota={primera} /></div>}
+
+    {resto.length > 0 && <div class="grid sec-grid">{resto.map((n, i) => <Tarjeta nota={n} i={i} conSeccion={false} conBajada />)}</div>}
+
+    {page.lastPage > 1 && (
+      <nav class="pages" aria-label="Paginación">
+        {page.url.prev && <a href={page.url.prev}>Anterior</a>}
+        {paginas.map((n) => n === page.currentPage ? <span aria-current="page">{n}</span> : <a href={urlPagina(n)}>{n}</a>)}
+        {page.url.next && <a href={page.url.next}>Siguiente</a>}
+      </nav>
+    )}
+  </main>
+</Base>

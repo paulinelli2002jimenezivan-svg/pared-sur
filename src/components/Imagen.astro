@@ -1,0 +1,17 @@
+---
+// Muestra la foto si existe; si no, el dibujo de montañas de la identidad.
+interface Props { src?: string; alt?: string; forma?: number }
+const { src, alt = '', forma = 0 } = Astro.props;
+const crestas = [
+  '0,120 0,70 80,30 140,65 210,15 300,60 300,120',
+  '0,120 0,60 70,45 150,20 230,55 300,35 300,120',
+  '0,120 0,80 90,50 160,70 240,25 300,70 300,120',
+  '0,120 0,50 60,70 130,20 200,60 300,30 300,120',
+  '0,120 0,75 100,35 170,80 250,30 300,55 300,120',
+  '0,120 0,65 50,40 140,75 220,20 300,65 300,120',
+];
+const puntos = crestas[Math.abs(forma) % crestas.length];
+---
+{src
+  ? <img src={src} alt={alt} loading="lazy" decoding="async">
+  : <svg viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><polygon fill="var(--ridge3)" points={puntos} /></svg>}

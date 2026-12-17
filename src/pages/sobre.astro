@@ -1,0 +1,38 @@
+---
+// Página fija "Sobre Pared Sur". Editá los textos directamente acá.
+import Base from '../layouts/Base.astro';
+import { SITIO, SECCIONES } from '../sitio';
+
+const fotoAutor = ''; // ej: '/fotos/ivan.jpg'
+const fotoBanda = ''; // ej: '/fotos/banda-sobre.jpg'
+---
+<Base titulo="Sobre la revista" descripcion="Qué es Pared Sur, qué secciones tiene y quién la hace." pieSinMargen>
+  <main>
+    <div class="wrap intro"><h1>Una revista independiente para contar las montañas</h1>
+      <p class="lede">Pared Sur es una revista digital de periodismo de montaña. Cuenta crónicas, cultura e historias de montañas, con mirada propia y sin intermediarios.</p></div>
+
+    <div class="band" aria-hidden="true">
+      {fotoBanda ? <img src={fotoBanda} alt=""> :
+      <svg viewBox="0 0 1200 300" preserveAspectRatio="none"><polygon fill="var(--ridge1)" points="0,300 0,150 140,100 260,170 420,50 560,150 700,80 860,180 1000,110 1200,190 1200,300"/><polygon fill="var(--ridge2)" points="0,300 0,220 180,170 320,230 520,140 680,220 880,150 1060,230 1200,200 1200,300"/><polygon fill="var(--ridge3)" points="0,300 0,270 220,240 400,275 640,230 820,272 1040,245 1200,270 1200,300"/></svg>}
+    </div>
+
+    <div class="wrap">
+      <div class="cols"><h2>Qué es Pared Sur</h2><div>
+        <p>Acá va el texto principal sobre la revista: cómo nació, por qué existe y qué la hace distinta. Podés contar la historia del proyecto en dos o tres párrafos, con tu propia voz.</p>
+        <p>También conviene explicar qué tipo de notas publica y a quién están dirigidas: gente que camina, escala o simplemente se interesa por la cultura de las montañas.</p>
+      </div></div>
+
+      <div class="cols"><h2>Qué vas a encontrar</h2>
+        <div class="rows small">
+          {SECCIONES.map((s) => <a href={`/${s.slug}`}><b>{s.nombre}</b><span>{s.corta}</span></a>)}
+          <a href="/youtube"><b>YouTube</b><span>Videos del canal</span></a>
+        </div></div>
+
+      <div class="cols"><h2>Quién la hace</h2>
+        <div class="bio"><div class="photo" aria-hidden="true">{fotoAutor ? <img src={fotoAutor} alt=""> : 'IS'}</div>
+          <div><h3>{SITIO.autor}</h3><p>Periodista, fotógrafo y montañista argentino. Dirige Pared Sur y escribe sobre la montaña y su cultura.</p></div></div></div>
+    </div>
+
+    <div class="band-accent"><div class="wrap"><h2>¿Tenés una historia de montaña para contar?</h2><a class="btn light" href="/contacto">Escribinos</a></div></div>
+  </main>
+</Base>

@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Destacada from '../components/Destacada.astro';
+import Tarjeta from '../components/Tarjeta.astro';
+import { SITIO, SECCIONES } from '../sitio';
+import { notasPublicadas } from '../notas';
+
+const notas = await notasPublicadas();
+const destacada = notas.find((n) => n.data.destacada) ?? notas[0];
+const ultimas = notas.filter((n) => n !== destacada).slice(0, 6);
+---
+<Base pieCompleto pieSinMargen imagen={SITIO.fotoPortada || undefined}>
+  <div class:list={['hero', { photo: SITIO.fotoPortada }]}>
+    {SITIO.fotoPortada
+      ? <img src={SITIO.fotoPortada} alt="" fetchpriority="high">
+      : <svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><polygon fill="var(--ridge1)" points="0,400 0,210 140,150 260,230 420,90 560,200 700,120 860,240 1000,160 1200,250 1200,400"/><polygon fill="var(--ridge2)" points="0,400 0,290 180,230 320,300 520,200 680,290 880,210 1060,300 1200,260 1200,400"/><polygon fill="var(--ridge3)" points="0,400 0,350 220,310 400,360 640,300 820,355 1040,320 1200,350 1200,400"/></svg>}
+    <div class="wrap"><h1>PARED SUR</h1><p>{SITIO.bajada}</p></div>
+  </div>
+
+  <main class="wrap">
+    {destacada ? (
+      <section class="block" aria-labelledby="dest"><h2 class="block" id="dest">Nota destacada</h2><Destacada nota={destacada} /></section>
+    ) : (
+      <p class="empty">Muy pronto, las primeras notas.</p>
+    )}
+
+    {ultimas.length > 0 && (
+      <section class="block" aria-labelledby="ult"><h2 class="block" id="ult">Últimas notas</h2>
+        <div class="grid">{ultimas.map((n, i) => <Tarjeta nota={n} i={i} />)}</div>
+      </section>
+    )}
+
+    <section class="block" aria-labelledby="sec"><h2 class="block" id="sec">Secciones</h2>
+      <div class="rows">
+        {SECCIONES.map((s) => <a href={`/${s.slug}`}><b>{s.nombre}</b><span>{s.corta}</span></a>)}
+        <a href="/youtube"><b>YouTube</b><span>Videos del canal</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="band-accent"><div class="wrap"><h2>Mirá la montaña en video</h2><a class="btn light" href="/youtube">Ver los videos</a></div></div>
+</Base>

@@ -1,0 +1,44 @@
+// ─────────────────────────────────────────────────────────────
+//  DATOS GENERALES DE PARED SUR
+//  Cambiá acá los links, el correo y los textos fijos.
+// ─────────────────────────────────────────────────────────────
+
+export const SITIO = {
+  nombre: 'Pared Sur',
+  bajada: 'Crónicas, cultura e historias de montañas',
+  descripcion: 'Revista digital independiente de periodismo de montaña.',
+  autor: 'Iván Soria',
+  autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
+
+  // Redes y contacto (reemplazá por los reales)
+  instagram: 'https://www.instagram.com/las_cronicasdeltanque/',
+  youtube: 'https://www.youtube.com/@Cr%C3%B3nicasDelTanque',
+  correo: 'paulinelli2002jimenezivan@gmail.com',
+
+  // Formulario de contacto: pegá acá la dirección que te dé Formspree
+  // (ej: https://formspree.io/f/abcdwxyz). Si queda vacío, el botón abre el correo.
+  formularioContacto: '',
+
+  // Suscripción por correo: dirección del formulario de tu servicio de newsletter.
+  // Si queda vacío, ese bloque no se muestra en el pie.
+  formularioNewsletter: '',
+
+  // Foto grande de la portada (guardala en public/fotos/). Vacío = dibujo de montañas.
+  fotoPortada: '',
+
+  notasPorPagina: 9,
+};
+
+export const SECCIONES = [
+  { slug: 'cronicas', nombre: 'Crónicas', corta: 'Relatos en primera persona', larga: 'Relatos en primera persona sobre cumbres, caminatas y vida en la montaña.' },
+  { slug: 'cultura', nombre: 'Cultura', corta: 'Gente, oficios y tradiciones de la montaña', larga: 'Gente, oficios y tradiciones de quienes viven y trabajan en la montaña.' },
+  { slug: 'historia', nombre: 'Historia', corta: 'Cumbres, pioneros y primeras ascensiones', larga: 'Cumbres, pioneros y primeras ascensiones que marcaron el montañismo.' },
+  { slug: 'expediciones', nombre: 'Expediciones', corta: 'Planificación, bitácoras y resultados', larga: 'Planificación, bitácoras y resultados de expediciones de montaña.' },
+] as const;
+
+export type SlugSeccion = (typeof SECCIONES)[number]['slug'];
+
+export const seccion = (slug: string) => SECCIONES.find((s) => s.slug === slug)!;
+
+export const fecha = (d: Date) =>
+  d.toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });

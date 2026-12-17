@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Imagen from '../components/Imagen.astro';
+import { SITIO, fecha } from '../sitio';
+import { videosOrdenados, miniatura } from '../notas';
+
+const [primero, ...resto] = await videosOrdenados();
+---
+<Base titulo="YouTube" descripcion="La montaña en video: expediciones, entrevistas y relatos del canal de Pared Sur." actual="youtube">
+  <main class="wrap">
+    <div class="sec-head split"><div><h1>YouTube</h1><p>La montaña en video: expediciones, entrevistas y relatos del canal de Pared Sur.</p></div>
+      <a class="btn" href={SITIO.youtube} target="_blank" rel="noopener">Suscribirme al canal</a></div>
+
+    {!primero && <p class="empty">Los videos del canal van a aparecer acá muy pronto.</p>}
+
+    {primero && (
+      <div class="feat vfeat sec-feat">
+        <a class="tile" href={primero.data.link} target="_blank" rel="noopener" aria-label={`Ver en YouTube: ${primero.data.titulo}`}>
+          <Imagen src={miniatura(primero)} forma={3} /><span class="play" aria-hidden="true"></span><span class="dur">{primero.data.duracion}</span></a>
+        <div><h2><a href={primero.data.link} target="_blank" rel="noopener">{primero.data.titulo}</a></h2>
+          {primero.data.descripcion && <p>{primero.data.descripcion}</p>}
+          <span class="date">{fecha(primero.data.fecha)}</span></div>
+      </div>
+    )}
+
+    {resto.length > 0 && (
+      <div class="grid vgrid sec-grid">
+        {resto.map((v, i) => (
+          <article>
+            <a class="tile" href={v.data.link} target="_blank" rel="noopener" aria-label={`Ver en YouTube: ${v.data.titulo}`}>
+              <Imagen src={miniatura(v)} forma={i} /><span class="play" aria-hidden="true"></span><span class="dur">{v.data.duracion}</span></a>
+            <h3><a href={v.data.link} target="_blank" rel="noopener">{v.data.titulo}</a></h3>
+            <span class="date">{fecha(v.data.fecha)}</span>
+          </article>
+        ))}
+      </div>
+    )}
+
+    <div class="more"><a href={SITIO.youtube} target="_blank" rel="noopener">Ver todos los videos en YouTube</a></div>
+  </main>
+</Base>

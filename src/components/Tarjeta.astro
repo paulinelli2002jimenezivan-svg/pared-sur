@@ -1,0 +1,17 @@
+---
+import Imagen from './Imagen.astro';
+import { seccion, fecha } from '../sitio';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props { nota: CollectionEntry<'notas'>; i?: number; conSeccion?: boolean; conBajada?: boolean; nivel?: 'h3' | 'h4' }
+const { nota, i = 0, conSeccion = true, conBajada = false } = Astro.props;
+const d = nota.data;
+const url = `/notas/${nota.id}`;
+---
+<article>
+  <a class="tile" href={url} aria-label={d.titulo}><Imagen src={d.portada} forma={i} /></a>
+  {conSeccion && <a class="cat" href={`/${d.seccion}`}>{seccion(d.seccion).nombre}</a>}
+  <h3><a href={url}>{d.titulo}</a></h3>
+  {conBajada && <p>{d.bajada}</p>}
+  <span class="date">{fecha(d.fecha)}</span>
+</article>

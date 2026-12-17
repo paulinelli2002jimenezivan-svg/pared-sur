@@ -1,0 +1,70 @@
+---
+import '../styles/global.css';
+import { SITIO, SECCIONES } from '../sitio';
+
+interface Props {
+  titulo?: string;
+  descripcion?: string;
+  imagen?: string;
+  actual?: string;
+  pieCompleto?: boolean;
+  pieSinMargen?: boolean;
+  tipo?: 'website' | 'article';
+}
+const { titulo, descripcion = SITIO.descripcion, imagen, actual, pieCompleto = false, pieSinMargen = false, tipo = 'website' } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · ${SITIO.nombre}` : `${SITIO.nombre}, ${SITIO.bajada.toLowerCase()}`;
+const canonica = new URL(Astro.url.pathname, Astro.site);
+const imagenAbs = imagen ? new URL(imagen, Astro.site).href : undefined;
+const anio = new Date().getFullYear();
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{tituloCompleto}</title>
+  <meta name="description" content={descripcion}>
+  <link rel="canonical" href={canonica}>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Pared Sur" href="/rss.xml">
+  <meta property="og:site_name" content={SITIO.nombre}>
+  <meta property="og:type" content={tipo}>
+  <meta property="og:title" content={titulo ?? SITIO.nombre}>
+  <meta property="og:description" content={descripcion}>
+  <meta property="og:url" content={canonica}>
+  {imagenAbs && <meta property="og:image" content={imagenAbs}>}
+  <meta name="twitter:card" content={imagenAbs ? 'summary_large_image' : 'summary'}>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-head"><div class="wrap">
+    <a class="logo" href="/">PARED SUR</a>
+    <nav class="site-nav" aria-label="Secciones">
+      {SECCIONES.map((s) => <a href={`/${s.slug}`} aria-current={actual === s.slug ? 'page' : undefined}>{s.nombre}</a>)}
+      <a href="/youtube" aria-current={actual === 'youtube' ? 'page' : undefined}>YouTube</a>
+    </nav>
+  </div></header>
+
+  <slot />
+
+  <footer class:list={['site-foot', { flush: pieSinMargen }]}><div class="wrap">
+    <div><div class="logo">PARED SUR</div><p>{SITIO.descripcion}</p></div>
+    <ul>
+      <li><a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href={SITIO.youtube} target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="/sobre">Sobre Pared Sur</a></li>
+      <li><a href="/contacto">Contacto</a></li>
+    </ul>
+    {pieCompleto && SITIO.formularioNewsletter && (
+      <form action={SITIO.formularioNewsletter} method="post">
+        <label for="mail">Recibí las notas nuevas en tu correo</label>
+        <input id="mail" name="email" type="email" required placeholder="nombre@correo.com">
+        <button class="btn light" type="submit">Suscribirme</button>
+      </form>
+    )}
+    <small>© {anio} Pared Sur · {SITIO.autor}</small>
+  </div></footer>
+</body>
+</html>

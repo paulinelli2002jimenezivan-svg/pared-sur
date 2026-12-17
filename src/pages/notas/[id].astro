@@ -1,0 +1,68 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Imagen from '../../components/Imagen.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import { SITIO, seccion, fecha } from '../../sitio';
+import { notasPublicadas, minutosDeLectura } from '../../notas';
+
+export async function getStaticPaths() {
+  const notas = await notasPublicadas();
+  return notas.map((nota) => ({ params: { id: nota.id }, props: { nota, todas: notas } }));
+}
+
+const { nota, todas } = Astro.props;
+const d = nota.data;
+const { Content } = await render(nota);
+const sec = seccion(d.seccion);
+const minutos = minutosDeLectura(nota.body);
+const iniciales = d.autor.split(' ').map((p) => p[0]).join('').slice(0, 2).toUpperCase();
+const otras = todas.filter((n) => n.id !== nota.id);
+const relacionadas = [...otras.filter((n) => n.data.seccion === d.seccion), ...otras.filter((n) => n.data.seccion !== d.seccion)].slice(0, 3);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${d.titulo} ${url}`)}`;
+---
+<Base titulo={d.titulo} descripcion={d.bajada} imagen={d.portada} actual={d.seccion} tipo="article">
+  <main>
+    <article>
+      <div class="narrow note-head">
+        <a class="cat" href={`/${d.seccion}`}>{sec.nombre}</a>
+        <h1>{d.titulo}</h1>
+        <p class="lede">{d.bajada}</p>
+        <div class="meta"><span>Por <b>{d.autor}</b></span><time datetime={d.fecha.toISOString()}>{fecha(d.fecha)}</time><span>{minutos} {minutos === 1 ? 'minuto' : 'minutos'} de lectura</span></div>
+      </div>
+
+      {d.portada && (
+        <figure class="cover"><div class="tile"><Imagen src={d.portada} alt={d.epigrafe ?? d.titulo} /></div>
+          {d.epigrafe && <figcaption>{d.epigrafe}</figcaption>}
+        </figure>
+      )}
+
+      <div class="narrow">
+        <div class="prose"><Content /></div>
+
+        <div class="share"><span>Compartí esta nota:</span>
+          <a href={whatsapp} target="_blank" rel="noopener">WhatsApp</a>
+          <button type="button" data-copiar={url}>Copiar link</button>
+        </div>
+        <div class="author"><div class="avatar" aria-hidden="true">{iniciales}</div><p><b>{d.autor}</b><br>{d.autor === SITIO.autor ? SITIO.autorBio : 'Colaboración para Pared Sur.'}</p></div>
+      </div>
+    </article>
+
+    {relacionadas.length > 0 && (
+      <section class="block"><div class="wrap"><h2 class="block">Seguí leyendo</h2>
+        <div class="grid">{relacionadas.map((n, i) => <Tarjeta nota={n} i={i} />)}</div>
+      </div></section>
+    )}
+  </main>
+</Base>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copiar]').forEach((b) => {
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copiar!); b.textContent = '¡Copiado!'; }
+      catch { b.textContent = 'No se pudo copiar'; }
+      setTimeout(() => (b.textContent = 'Copiar link'), 2000);
+    });
+  });
+</script>
