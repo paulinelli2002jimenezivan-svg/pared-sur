@@ -5,7 +5,7 @@ seccion: editorial
 fecha: 2026-12-17
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/presentacion-montana.jpg
-epigrafe: "Foto: Iván Paulinelli Jimenez."
+epigrafe: "El Aconcagua al atardecer. Foto: Iván Paulinelli Jimenez."
 destacada: true
 borrador: false
 ---

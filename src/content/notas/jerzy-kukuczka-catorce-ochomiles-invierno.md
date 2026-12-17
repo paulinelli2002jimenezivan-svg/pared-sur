@@ -3,7 +3,7 @@ titulo: "Jerzy Kukuczka: el obrero que le arrancó la gloria al invierno"
 bajada: "De electricista en la Silesia industrial a segundo hombre en completar los catorce ochomiles: diez rutas nuevas, cuatro cumbres en pleno invierno y una ética forjada en la escasez que marcó la historia del montañismo."
 seccion: historia
 fecha: 2026-12-17
-autor: "Redacción Pared Sur"
+autor: "Iván Paulinelli Jimenez"
 destacada: false
 borrador: false
 ---
