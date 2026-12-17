@@ -9,6 +9,7 @@ export const SITIO = {
   descripcion: 'Revista digital independiente de periodismo de montaña.',
   autor: 'Iván Soria',
   autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
+  autorFoto: '/fotos/ivan-soria.jpg',
 
   // Redes y contacto (reemplazá por los reales)
   instagram: 'https://www.instagram.com/las_cronicasdeltanque/',
@@ -36,9 +37,14 @@ export const SECCIONES = [
   { slug: 'expediciones', nombre: 'Expediciones', corta: 'Planificación, bitácoras y resultados', larga: 'Planificación, bitácoras y resultados de expediciones de montaña.' },
 ] as const;
 
-export type SlugSeccion = (typeof SECCIONES)[number]['slug'];
+// Secciones que existen pero no aparecen en el menú de arriba.
+export const SECCIONES_OCULTAS = [
+  { slug: 'editorial', nombre: 'Editorial', corta: 'Textos de la revista', larga: 'Presentaciones, anuncios y textos de la revista sobre su propio camino.' },
+] as const;
 
-export const seccion = (slug: string) => SECCIONES.find((s) => s.slug === slug)!;
+export const TODAS_LAS_SECCIONES = [...SECCIONES, ...SECCIONES_OCULTAS];
+
+export const seccion = (slug: string) => TODAS_LAS_SECCIONES.find((s) => s.slug === slug)!;
 
 export const fecha = (d: Date) =>
   d.toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });

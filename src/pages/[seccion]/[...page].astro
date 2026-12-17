@@ -3,12 +3,12 @@ import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Destacada from '../../components/Destacada.astro';
 import Tarjeta from '../../components/Tarjeta.astro';
-import { SITIO, SECCIONES } from '../../sitio';
+import { SITIO, TODAS_LAS_SECCIONES } from '../../sitio';
 import { notasPublicadas } from '../../notas';
 
 export const getStaticPaths = (async ({ paginate }) => {
   const notas = await notasPublicadas();
-  return SECCIONES.flatMap((s) => {
+  return TODAS_LAS_SECCIONES.flatMap((s) => {
     const deLaSeccion = notas.filter((n) => n.data.seccion === s.slug);
     return paginate(deLaSeccion, { params: { seccion: s.slug }, props: { sec: s, total: deLaSeccion.length }, pageSize: SITIO.notasPorPagina });
   });

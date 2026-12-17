@@ -7,7 +7,7 @@ const notas = defineCollection({
   schema: z.object({
     titulo: z.string(),
     bajada: z.string(),
-    seccion: z.enum(['cronicas', 'cultura', 'historia', 'expediciones']),
+    seccion: z.enum(['cronicas', 'cultura', 'historia', 'expediciones', 'editorial']),
     fecha: z.coerce.date(),
     autor: z.string().default('Iván Soria'),
     portada: z.string().optional(),
