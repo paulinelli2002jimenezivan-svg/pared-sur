@@ -11,6 +11,7 @@ const notas = defineCollection({
     fecha: z.coerce.date(),
     autor: z.string().default('Iván Paulinelli Jimenez'),
     portada: z.string().optional(),
+    miniatura: z.string().optional(), // foto solo para la tarjeta de afuera (si no hay portada)
     epigrafe: z.string().optional(),
     destacada: z.boolean().default(false),
     borrador: z.boolean().default(false),

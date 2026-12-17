@@ -26,6 +26,7 @@ export const SITIO = {
 
   // Foto grande de la portada (guardala en public/fotos/). Vacío = dibujo de montañas.
   fotoPortada: '/fotos/portada-ascenso.jpg',
+  creditoPortada: 'Maximiliano Marcone en el Cerro El Bolsón, Tucumán. Foto: Iván Paulinelli Jimenez.',
 
   // Montañas recortadas (PNG/WebP con fondo transparente) para la portada en versión clara.
   // Si está cargada, tiene prioridad sobre fotoPortada.

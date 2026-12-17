@@ -4,6 +4,7 @@ bajada: "De electricista en la Silesia industrial a segundo hombre en completar 
 seccion: historia
 fecha: 2026-12-17
 autor: "Iván Paulinelli Jimenez"
+miniatura: /fotos/kukuczka-estampilla-polonia.jpg
 destacada: false
 borrador: false
 ---

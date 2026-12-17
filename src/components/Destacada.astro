@@ -9,7 +9,7 @@ const d = nota.data;
 const url = `/notas/${nota.id}`;
 ---
 <div class="feat">
-  <a class="tile" href={url} aria-label={d.titulo}><Imagen src={d.portada} forma={3} /></a>
+  <a class="tile" href={url} aria-label={d.titulo}><Imagen src={d.miniatura ?? d.portada} forma={3} /></a>
   <div>
     <a class="cat" href={`/${d.seccion}`}>{seccion(d.seccion).nombre}</a>
     <h3><a href={url}>{d.titulo}</a></h3>
