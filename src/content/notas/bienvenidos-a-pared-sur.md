@@ -10,7 +10,7 @@ destacada: true
 borrador: false
 ---
 
-Buenos días, buenas tardes o buenas noches a quienes estén leyendo estas primeras líneas. Hoy arranca una etapa muy especial para mí y para este proyecto. Esta es la nota inaugural de la página web de Pared Sur. Dimos el salto de pensar esto como una revista a construir una revista digital viva, con su propio espacio en la red, donde vamos a ir sumando crónicas, cultura, historia, expediciones y mucho más. Además, desde acá mismo van a poder conectar con mi [canal de YouTube](https://www.youtube.com/@Cr%C3%B3nicasDelTanque) y con las redes sociales para no perderse el lado audiovisual de cada salida.
+Buenos días, buenas tardes o buenas noches a quienes estén leyendo estas primeras líneas. Hoy arranca una etapa muy especial para mí y para este proyecto. Esta es la nota inaugural de la página web de Pared Sur. Dimos el salto de pensar esto como una revista a construir una revista digital viva, con su propio espacio en la red, donde vamos a ir sumando crónicas, cultura, historia, rutas y mucho más. Además, desde acá mismo van a poder conectar con mi [canal de YouTube](https://www.youtube.com/@Cr%C3%B3nicasDelTanque) y con las redes sociales para no perderse el lado audiovisual de cada salida.
 
 Como muchos ya saben, mi nombre es Iván Paulinelli Jimenez —o El Tanque, como me conocen por ahí— y en Instagram me encuentran como [@las_cronicasdeltanque](https://www.instagram.com/las_cronicasdeltanque/). Tengo 24 años, soy periodista de montaña, estudiante avanzado a punto de recibirme de Comunicación Social y, sobre todo, un enamorado de la montaña y de todo lo que pasa cuando uno se mete en ella.
 

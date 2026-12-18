@@ -16,7 +16,7 @@ body>main{flex:1}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1120px;width:100%;margin:0 auto;padding:0 20px}
 .narrow{max-width:700px;margin:0 auto;padding:0 20px}
 
 /* Encabezado */
@@ -201,3 +201,9 @@ figcaption{font-size:13px;color:var(--ink2);margin-top:8px;line-height:1.5}
 .hero.silueta+main{border-top:0}
 
 .hero .credito{position:absolute;right:20px;bottom:14px;left:auto;top:auto;z-index:1;font-size:12px;color:rgba(255,255,255,.88);text-shadow:0 1px 6px rgba(0,0,0,.6);max-width:70%;text-align:right}
+
+/* Bloque de invitación en una sección (Rutas) */
+.invitacion{margin:40px 0 0;padding:28px 32px;background:var(--field);border-left:3px solid var(--accent);max-width:760px}
+.invitacion p{font-family:var(--serif);font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 16px}
+.invitacion .btn{margin-top:6px}
+@media (max-width:760px){.invitacion{padding:22px 20px}.invitacion p{font-size:17px}}

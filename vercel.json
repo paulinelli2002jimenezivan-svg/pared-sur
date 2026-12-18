@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/expediciones", "destination": "/rutas", "permanent": true },
+    { "source": "/expediciones/:path*", "destination": "/rutas", "permanent": true }
+  ]
+}

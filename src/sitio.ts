@@ -39,7 +39,12 @@ export const SECCIONES = [
   { slug: 'cronicas', nombre: 'Crónicas', corta: 'Relatos en primera persona', larga: 'Relatos en primera persona sobre cumbres, caminatas y vida en la montaña.' },
   { slug: 'cultura', nombre: 'Cultura', corta: 'Quienes trabajan en la montaña, sus oficios y tradiciones', larga: 'Gente, oficios y tradiciones de quienes viven y trabajan en la montaña.' },
   { slug: 'historia', nombre: 'Historia', corta: 'Cumbres del mundo, pioneros y primeras ascensiones', larga: 'Cumbres, pioneros y primeras ascensiones que marcaron el montañismo.' },
-  { slug: 'expediciones', nombre: 'Expediciones', corta: 'Planificación, bitácoras y resultados, propias y de compañeros', larga: 'Planificación, bitácoras y resultados de expediciones de montaña.' },
+  { slug: 'rutas', nombre: 'Rutas', corta: 'Cómo llegar y cómo subir cada montaña', larga: 'Accesos, permisos, épocas y rutas de ascenso de las montañas de Argentina y de toda la cordillera.',
+    invitacion: [
+      'En esta sección vamos a publicar artículos sobre las distintas rutas de ascenso de las montañas de Argentina y de toda la cordillera. Cada nota va a reunir lo necesario para planificar una salida, desde cómo llegar y qué permisos tramitar hasta la mejor época, los campamentos y lo que conviene saber de cada tramo.',
+      'Si conocés una ruta que valga la pena compartir o querés escribir sobre una, nos encantaría leerte. Escribinos y la sumamos a Pared Sur.',
+    ],
+    botonInvitacion: 'Proponer una ruta' },
 ] as const;
 
 // Secciones que existen pero no aparecen en el menú de arriba.
