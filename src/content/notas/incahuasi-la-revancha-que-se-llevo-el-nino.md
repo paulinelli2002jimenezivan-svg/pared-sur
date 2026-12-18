@@ -4,8 +4,8 @@ bajada: "Volvimos a la Puna catamarqueña por una cuenta pendiente con el Incahu
 seccion: expediciones
 fecha: 2026-12-18
 autor: "Iván Paulinelli Jimenez"
-portada: /fotos/incahuasi-portada-las-grutas.jpg
-epigrafe: "Diego Cruz y Mauricio Villagra en Las Grutas, con la montaña recién nevada detrás. Foto de Iván Paulinelli Jimenez."
+portada: /fotos/incahuasi-portada-los-tres.jpg
+epigrafe: "Diego Cruz, Mauricio Villagra e Iván Paulinelli Jimenez sobre la Ruta 60, frente a Las Grutas y con la montaña recién nevada detrás."
 destacada: false
 borrador: false
 ---
@@ -52,11 +52,23 @@ Llegamos a la frontera a las 15.40. No había nadie más que una casa rodante co
 
 *La selfie de rigor en el paso fronterizo. Foto de Iván Paulinelli Jimenez.*
 
+![Cartel verde con las distancias al Paso de San Francisco, Copiapó y Chañaral, con la montaña nevada de fondo](/fotos/incahuasi-cartel-paso-san-francisco.jpg)
+
+*A 21 kilómetros del Paso de San Francisco, con la cordillera cubierta de nieve. Foto de Iván Paulinelli Jimenez.*
+
 ## Un asado a 4.000 metros
 
 En Las Grutas nos encontramos con un grupo grande de catamarqueños y con un amigo porteño de La Matanza, del que todavía no nos acordamos el nombre pero al que le tenemos un gran aprecio. Él estaba por intentar algunas montañas. Los catamarqueños habían ido por el San Francisco, pero se volvían por el mal tiempo. La tormenta ya asomaba en el horizonte y el pronóstico no pintaba bien.
 
-Bajamos todo el equipo y nos instalamos en una habitación bastante espaciosa para los tres. Merendamos y a las siete de la tarde ya estaba prendiendo el fuego para un asado. Comer un asado a 4.000 metros, que es la altura de Las Grutas, tiene algo muy particular. Antes de cenar apareció un zorro mediano merodeando cerca de la ventana y pudimos sacarle fotos. Me quedé obsesionado con su pelaje, con sus ojos y con la tranquilidad con la que se movía, como si el viento helado no le hiciera nada. Comimos el asado y nos fuimos a dormir.
+Bajamos todo el equipo y nos instalamos en una habitación bastante espaciosa para los tres. Merendamos y a las siete de la tarde ya estaba prendiendo el fuego para un asado. Comer un asado a 4.000 metros, que es la altura de Las Grutas, tiene algo muy particular. ![Parrilla con carne y chorizos sobre el fuego en Las Grutas](/fotos/incahuasi-asado-las-grutas.jpg)
+
+*El asado a 4.000 metros, al reparo del viento en Las Grutas. Foto de Iván Paulinelli Jimenez.*
+
+Antes de cenar apareció un zorro mediano merodeando cerca de la ventana y pudimos sacarle fotos. Me quedé obsesionado con su pelaje, con sus ojos y con la tranquilidad con la que se movía, como si el viento helado no le hiciera nada. Comimos el asado y nos fuimos a dormir.
+
+![Un zorro de pelaje claro y despeinado camina sobre las rocas volcánicas](/fotos/incahuasi-zorro.jpg)
+
+*El zorro que nos visitó en Las Grutas, tranquilo entre las rocas. Foto de Iván Paulinelli Jimenez.*
 
 ![Diego Cruz y Mauricio Villagra en Las Grutas, con el volcán nevado de fondo](/fotos/incahuasi-diego-mauri-las-grutas.jpg)
 
@@ -77,6 +89,10 @@ El lunes nos levantamos a las tres de la mañana para ver una lluvia de meteorit
 Volvimos a despertarnos cerca de las ocho y ahí entendimos que el tiempo no iba a mejorar en toda la semana. Tomamos la triste decisión de abortar la revancha en el Incahuasi por la ruta normal y cambiar el objetivo por el volcán San Francisco, del lado argentino. Diego no lo había subido y el Mauri y yo sí. Nos dijimos que al menos estaría bueno hacer un seismil y no volver con las manos vacías.
 
 Después del almuerzo cargamos todo, pero el camino estaba tapado de nieve y no nos dejó avanzar. Nos sacamos fotos y grabamos videos de la situación, y a las 14.40 tomamos la decisión que nadie quería tomar. Volvíamos a Tucumán sin cumbre y sin siquiera un intento, porque el clima no daba para más.
+
+![Selfie de los tres montañistas sonriendo junto a la ruta cubierta de nieve](/fotos/incahuasi-camino-nevado.jpg)
+
+*La nieve que nos cerró el camino al San Francisco. Aun así, nos fuimos sonriendo. Foto de Iván Paulinelli Jimenez.*
 
 ## Lo que la montaña no deja
 
