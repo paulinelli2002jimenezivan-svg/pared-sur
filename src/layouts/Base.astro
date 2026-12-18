@@ -62,6 +62,7 @@ const anio = new Date().getFullYear();
       <li><a href={SITIO.youtube} target="_blank" rel="noopener">YouTube</a></li>
       <li><a href="/sobre">Sobre Pared Sur</a></li>
       <li><a href="/contacto">Contacto</a></li>
+      <li><a href={`mailto:${SITIO.correo}`}>{SITIO.correo}</a></li>
       {SITIO.whatsapp && <li><a href={`https://wa.me/${SITIO.whatsapp}`} target="_blank" rel="noopener">WhatsApp</a></li>}
     </ul>
     {pieCompleto && SITIO.formularioNewsletter && (
