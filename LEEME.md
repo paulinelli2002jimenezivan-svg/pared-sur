@@ -1,6 +1,6 @@
 # Pared Sur · sitio web
 
-Portal digital de montaña. Sitio hecho con Astro y publicado en Vercel.
+Medio digital independiente de montaña. Sitio hecho con Astro y publicado en Vercel.
 
 ## Qué hay en cada carpeta
 

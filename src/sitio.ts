@@ -6,7 +6,7 @@
 export const SITIO = {
   nombre: 'Pared Sur',
   bajada: 'Crónicas, cultura e historias de montañas',
-  descripcion: 'Portal digital independiente de montaña.',
+  descripcion: 'Medio digital independiente de montaña.',
   autor: 'Iván Paulinelli Jimenez',
   autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
   autorFoto: '/fotos/ivan-paulinelli-jimenez.jpg',
@@ -49,7 +49,7 @@ export const SECCIONES = [
 
 // Secciones que existen pero no aparecen en el menú de arriba.
 export const SECCIONES_OCULTAS = [
-  { slug: 'editorial', nombre: 'Editorial', corta: 'Textos del portal', larga: 'Presentaciones, anuncios y textos del portal sobre su propio camino.' },
+  { slug: 'editorial', nombre: 'Editorial', corta: 'Textos del medio', larga: 'Presentaciones, anuncios y textos del medio sobre su propio camino.' },
 ] as const;
 
 export const TODAS_LAS_SECCIONES = [...SECCIONES, ...SECCIONES_OCULTAS];
