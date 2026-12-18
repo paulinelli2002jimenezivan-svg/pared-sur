@@ -14,7 +14,9 @@ export const SITIO = {
   // Redes y contacto (reemplazá por los reales)
   instagram: 'https://www.instagram.com/las_cronicasdeltanque/',
   youtube: 'https://www.youtube.com/@Cr%C3%B3nicasDelTanque',
-  correo: 'paulinelli2002jimenezivan@gmail.com',
+  correo: 'paredsurmedio@gmail.com',
+  // WhatsApp: número con código de país, sin + ni espacios (ej: 5493815551234). Vacío = no se muestra.
+  whatsapp: '',
 
   // Formulario de contacto: pegá acá la dirección que te dé Formspree
   // (ej: https://formspree.io/f/abcdwxyz). Si queda vacío, el botón abre el correo.
