@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Imagen from '../../components/Imagen.astro';
 import Tarjeta from '../../components/Tarjeta.astro';
+import Newsletter from '../../components/Newsletter.astro';
 import { SITIO, seccion, fecha } from '../../sitio';
 import { notasPublicadas, minutosDeLectura } from '../../notas';
 
@@ -48,6 +49,7 @@ const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${d.titulo} ${url}`)
           <button type="button" data-copiar={url}>Copiar link</button>
         </div>
         <div class="author"><div class="avatar" aria-hidden="true">{d.autor === SITIO.autor && SITIO.autorFoto ? <img src={SITIO.autorFoto} alt="" /> : iniciales}</div><p><b>{d.autor}</b><br>{bio}</p></div>
+        <div class="newsletter-nota"><Newsletter /></div>
       </div>
     </article>
 

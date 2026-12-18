@@ -207,3 +207,25 @@ figcaption{font-size:13px;color:var(--ink2);margin-top:8px;line-height:1.5}
 .invitacion p{font-family:var(--serif);font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 16px}
 .invitacion .btn{margin-top:6px}
 @media (max-width:760px){.invitacion{padding:22px 20px}.invitacion p{font-size:17px}}
+
+/* Newsletter (MailerLite) */
+.newsletter{background:var(--tile);margin:56px 0 0;padding:40px 0}
+.newsletter .ml-form-embedWrapper{max-width:1120px;margin:0 auto;padding:0 20px}
+.newsletter .row-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:start}
+.newsletter h2{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.2;margin:0 0 10px;color:var(--ink)}
+.newsletter p{font-family:var(--serif);font-size:18px;line-height:1.55;color:var(--ink2);margin:0}
+.newsletter input[type=email]{width:100%;padding:13px 14px;border:0.5px solid var(--ridge3);border-radius:4px;background:var(--field);color:var(--ink);font-family:var(--sans);font-size:16px;margin:0 0 12px}
+.newsletter .ml-form-recaptcha{margin:0 0 12px;min-height:78px}
+.newsletter .btn{width:100%;padding:13px 22px;font-size:16px}
+.newsletter .btn.loading{display:flex;justify-content:center;align-items:center}
+.newsletter .ml-error input{border-color:#C0392B}
+.newsletter .ml-error .g-recaptcha iframe{outline:1px solid #C0392B}
+.ml-form-embedSubmitLoad{display:inline-block;width:20px;height:20px}
+.ml-form-embedSubmitLoad:after{content:" ";display:block;width:11px;height:11px;margin:1px;border-radius:50%;border:4px solid #F3EEE4;border-color:#F3EEE4 #F3EEE4 #F3EEE4 transparent;animation:mlcarga 1.2s linear infinite}
+@keyframes mlcarga{to{transform:rotate(360deg)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.newsletter-nota{margin-top:40px}
+.newsletter-nota .newsletter{margin:0;border-radius:4px}
+.newsletter-nota .newsletter .row-form{grid-template-columns:minmax(0,1fr)}
+.newsletter-nota .newsletter .ml-form-embedWrapper{padding:0 28px}
+@media (max-width:760px){.newsletter .row-form{grid-template-columns:minmax(0,1fr)}}

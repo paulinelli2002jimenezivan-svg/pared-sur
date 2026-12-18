@@ -4,6 +4,7 @@ import Destacada from '../components/Destacada.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITIO, SECCIONES } from '../sitio';
 import { notasPublicadas } from '../notas';
+import Newsletter from '../components/Newsletter.astro';
 
 const notas = await notasPublicadas();
 const destacada = notas.find((n) => n.data.destacada) ?? notas[0];
@@ -41,5 +42,7 @@ const ultimas = notas.filter((n) => n !== destacada).slice(0, 6);
     </section>
   </main>
 
-  <div class="band-accent"><div class="wrap"><h2>Mirá la montaña en video</h2><a class="btn light" href="/youtube">Ver los videos</a></div></div>
+  <Newsletter />
+
+  <div class="band-accent" style="margin-top:0"><div class="wrap"><h2>Mirá la montaña en video</h2><a class="btn light" href="/youtube">Ver los videos</a></div></div>
 </Base>

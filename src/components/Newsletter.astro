@@ -1,0 +1,54 @@
+---
+// Formulario de suscripción conectado a MailerLite (grupo "Newsletter Pared Sur").
+// Usa el script oficial de MailerLite, que se encarga del reCAPTCHA, el envío y el mensaje de éxito.
+const ML_CUENTA = '2876985';
+const ML_FORM = '207228110369719920';
+const ML_ID = '50136276';
+const accion = `https://assets.mailerlite.com/jsonp/${ML_CUENTA}/forms/${ML_FORM}/subscribe`;
+---
+<section class="newsletter" aria-labelledby="nl-titulo">
+  <div id={`mlb2-${ML_ID}`} class={`ml-form-embedContainer ml-subscribe-form ml-subscribe-form-${ML_ID}`}>
+    <div class="ml-form-embedWrapper embedForm">
+      <div class="ml-form-embedBody row-form">
+        <div class="nl-texto">
+          <h2 id="nl-titulo">Pared Sur en tu correo</h2>
+          <p>Recibí las crónicas, rutas e historias de montaña apenas se publican. Sin spam, te das de baja cuando quieras.</p>
+        </div>
+        <form class="ml-block-form" action={accion} data-code="" method="post" target="_blank">
+          <div class="ml-form-formContent">
+            <div class="ml-form-fieldRow ml-last-item">
+              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                <label for="nl-email" class="sr-only">Tu correo electrónico</label>
+                <input id="nl-email" aria-required="true" type="email" class="form-control" name="fields[email]" placeholder="Tu correo electrónico" autocomplete="email" />
+              </div>
+            </div>
+          </div>
+          <div class="ml-form-recaptcha ml-validate-required">
+            <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+          </div>
+          <input type="hidden" name="ml-submit" value="1" />
+          <div class="ml-form-embedSubmit">
+            <button type="submit" class="btn primary">Suscribirme</button>
+            <button disabled="disabled" style="display: none;" type="button" class="btn loading"><span class="ml-form-embedSubmitLoad"></span><span class="sr-only">Enviando…</span></button>
+          </div>
+          <input type="hidden" name="anticsrf" value="true" />
+        </form>
+      </div>
+      <div class="ml-form-successBody row-success" style="display: none">
+        <h2>¡Gracias por sumarte!</h2>
+        <p>Revisá tu correo y confirmá la suscripción. Nos vemos en la montaña.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script is:inline define:vars={{ ML_ID, ML_CUENTA, ML_FORM }}>
+  window['ml_webform_success_' + ML_ID] = function () {
+    var c = document.querySelector('.ml-subscribe-form-' + ML_ID);
+    c.querySelector('.row-success').style.display = 'block';
+    c.querySelector('.row-form').style.display = 'none';
+  };
+  fetch('https://assets.mailerlite.com/jsonp/' + ML_CUENTA + '/forms/' + ML_FORM + '/takel').catch(function () {});
+</script>
+<script is:inline src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script is:inline src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2"></script>
