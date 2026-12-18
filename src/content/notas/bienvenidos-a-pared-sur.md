@@ -1,6 +1,6 @@
 ---
 titulo: "Bienvenidos a Pared Sur: el salto a nuestra revista digital"
-bajada: "La nota inaugural de la web: quién está detrás de Pared Sur, qué vamos a contar y hacia dónde va esta revista independiente de periodismo de montaña."
+bajada: "La nota inaugural de la web: quién está detrás de Pared Sur, qué vamos a contar y hacia dónde va esta revista digital independiente de montaña."
 seccion: editorial
 fecha: 2026-12-17
 autor: "Iván Paulinelli Jimenez"

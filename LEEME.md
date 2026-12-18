@@ -1,6 +1,6 @@
 # Pared Sur · sitio web
 
-Revista digital de periodismo de montaña. Sitio hecho con Astro y publicado en Vercel.
+Revista digital de montaña. Sitio hecho con Astro y publicado en Vercel.
 
 ## Qué hay en cada carpeta
 

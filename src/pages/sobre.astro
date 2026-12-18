@@ -4,12 +4,12 @@ import Base from '../layouts/Base.astro';
 import { SITIO, SECCIONES } from '../sitio';
 
 const fotoAutor = SITIO.autorFoto;
-const fotoBanda = ''; // ej: '/fotos/banda-sobre.jpg'
+const fotoBanda = '/fotos/sobre-mar-de-nubes.jpg';
 ---
 <Base titulo="Sobre la revista" descripcion="Qué es Pared Sur, qué secciones tiene y quién la hace." pieSinMargen>
   <main>
     <div class="wrap intro"><h1>Una revista independiente para contar las montañas</h1>
-      <p class="lede">Pared Sur es una revista digital de periodismo de montaña. Cuenta crónicas, cultura e historias de montañas, con mirada propia y sin intermediarios.</p></div>
+      <p class="lede">Pared Sur es una revista digital de montaña. Cuenta crónicas, cultura e historias de montañas, con mirada propia y sin intermediarios.</p></div>
 
     <div class="band" aria-hidden="true">
       {fotoBanda ? <img src={fotoBanda} alt=""> :
@@ -18,14 +18,15 @@ const fotoBanda = ''; // ej: '/fotos/banda-sobre.jpg'
 
     <div class="wrap">
       <div class="cols"><h2>Qué es Pared Sur</h2><div>
-        <p>Acá va el texto principal sobre la revista: cómo nació, por qué existe y qué la hace distinta. Podés contar la historia del proyecto en dos o tres párrafos, con tu propia voz.</p>
-        <p>También conviene explicar qué tipo de notas publica y a quién están dirigidas: gente que camina, escala o simplemente se interesa por la cultura de las montañas.</p>
+        <p>Pared Sur nació en 2025 a partir de una curiosidad: mostrarle al mundo el montañismo en todas sus facetas. No solo el himalayismo o el alpinismo, sino también el andinismo y lo que significa subir montañas en el norte argentino.</p>
+        <p>Con esa idea hice tres ediciones de la revista, que escribí y diagramé yo mismo. En diciembre de 2025, después de hacer cumbre en el Aconcagua, apareció el siguiente paso: darle a Pared Sur una página web propia. Hoy eso se concretó.</p>
+        <p>Esta web es una revista digital que se actualiza constantemente. Acá vas a encontrar crónicas, cultura, historia y expediciones, y también el canal de YouTube de Las Crónicas del Tanque para ver la montaña en video.</p>
       </div></div>
 
       <div class="cols"><h2>Qué vas a encontrar</h2>
         <div class="rows small">
           {SECCIONES.map((s) => <a href={`/${s.slug}`}><b>{s.nombre}</b><span>{s.corta}</span></a>)}
-          <a href="/youtube"><b>YouTube</b><span>Videos del canal</span></a>
+          <a href="/youtube"><b>YouTube</b><span>Los videos de Las Crónicas del Tanque</span></a>
         </div></div>
 
       <div class="cols"><h2>Quién la hace</h2>

@@ -6,7 +6,7 @@
 export const SITIO = {
   nombre: 'Pared Sur',
   bajada: 'Crónicas, cultura e historias de montañas',
-  descripcion: 'Revista digital independiente de periodismo de montaña.',
+  descripcion: 'Revista digital independiente de montaña.',
   autor: 'Iván Paulinelli Jimenez',
   autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
   autorFoto: '/fotos/ivan-soria.jpg',
@@ -37,9 +37,9 @@ export const SITIO = {
 
 export const SECCIONES = [
   { slug: 'cronicas', nombre: 'Crónicas', corta: 'Relatos en primera persona', larga: 'Relatos en primera persona sobre cumbres, caminatas y vida en la montaña.' },
-  { slug: 'cultura', nombre: 'Cultura', corta: 'Gente, oficios y tradiciones de la montaña', larga: 'Gente, oficios y tradiciones de quienes viven y trabajan en la montaña.' },
-  { slug: 'historia', nombre: 'Historia', corta: 'Cumbres, pioneros y primeras ascensiones', larga: 'Cumbres, pioneros y primeras ascensiones que marcaron el montañismo.' },
-  { slug: 'expediciones', nombre: 'Expediciones', corta: 'Planificación, bitácoras y resultados', larga: 'Planificación, bitácoras y resultados de expediciones de montaña.' },
+  { slug: 'cultura', nombre: 'Cultura', corta: 'Quienes trabajan en la montaña, sus oficios y tradiciones', larga: 'Gente, oficios y tradiciones de quienes viven y trabajan en la montaña.' },
+  { slug: 'historia', nombre: 'Historia', corta: 'Cumbres del mundo, pioneros y primeras ascensiones', larga: 'Cumbres, pioneros y primeras ascensiones que marcaron el montañismo.' },
+  { slug: 'expediciones', nombre: 'Expediciones', corta: 'Planificación, bitácoras y resultados, propias y de compañeros', larga: 'Planificación, bitácoras y resultados de expediciones de montaña.' },
 ] as const;
 
 // Secciones que existen pero no aparecen en el menú de arriba.
