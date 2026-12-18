@@ -17,7 +17,7 @@ Volvimos por nuestra revancha, pero la montaña nos tenía preparada una respues
 | Objetivo | Volcán Incahuasi (6.638 m), por la ruta normal |
 | Plan B | Volcán San Francisco, desde el lado argentino |
 | Integrantes | Diego Cruz, Mauricio Villagra e Iván Paulinelli Jimenez |
-| Fechas | Del 11 al 14 de diciembre de 2026 |
+| Fechas | Semana Santa, abril de 2026 |
 | Base | Las Grutas, a unos 4.000 metros |
 | Punto más alto | 4.600 metros, en camioneta, rumbo al campamento base |
 | Resultado | Sin cumbre, por el mal tiempo |
