@@ -24,7 +24,7 @@ Lo que se pide en una apacheta tiene que ver con el viaje. Descanso, fuerzas par
 
 ![Varias apachetas sobre una roca al costado de un sendero de montaña](/fotos/apacheta-negruyoq.jpg)
 
-*Apachetas sobre la roca en Negruyoq, al costado del sendero. Foto vía Wikimedia Commons.*
+*Apachetas sobre la roca en el sitio arqueológico de Negruyoq, a orillas del río Chakan, en Perú. Foto de Nina Reicer / Wikimedia Commons (CC BY 4.0).*
 
 ## El altar de la Pachamama
 
@@ -52,7 +52,7 @@ En la montaña es fácil confundirlas con los mojones, esas torres de piedras m�
 
 ![Apacheta de piedras grandes en la cumbre de un cerro, con montañas al fondo](/fotos/apacheta-cerro-de-los-seis.jpg)
 
-*Apacheta en la cumbre del Cerro de los Seis. Foto vía Wikimedia Commons.*
+*Apacheta en la cumbre del Cerro de los Seis. Foto de Roberto Pampa / Wikimedia Commons (CC BY-SA 3.0).*
 
 Para quienes salimos a la montaña, eso implica algunas cosas. No desarmar una apacheta ni sacarle piedras para hacer otra cosa. No llevarse las ofrendas, por más que parezcan basura. Y si uno decide sumar su piedra, hacerlo con el mismo respeto con que lo hicieron los que vinieron antes.
 
