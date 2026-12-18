@@ -4,6 +4,8 @@ bajada: "En los abras del norte argentino, una pila de piedras recibe a quien ll
 seccion: cultura
 fecha: 2026-12-18
 autor: "Iván Paulinelli Jimenez"
+portada: /fotos/apacheta-patapampa-colca.jpg
+epigrafe: "Apacheta en el sector de Patapampa, en el valle del Colca, Perú. Foto vía Wikimedia Commons."
 destacada: false
 borrador: false
 ---
@@ -19,6 +21,10 @@ La regla es simple. El que llega a la apacheta deja una piedra arriba de las otr
 Junto con la piedra, los lugareños acostumbraban dejar algo más. Unas hojas de coca, un cigarro, un fleco del poncho. Si había un forastero cerca, lo hacían con disimulo, porque la ofrenda era algo íntimo entre el caminante y la tierra. Hoy entre las piedras también aparecen acullicos, botellas, latas y colillas, la versión moderna de una costumbre que no se cortó.
 
 Lo que se pide en una apacheta tiene que ver con el viaje. Descanso, fuerzas para seguir, protección, salud y permiso para entrar en un lugar nuevo. Hay quienes dicen que con la piedra se deja también el cansancio del tramo recorrido, para seguir más liviano.
+
+![Varias apachetas sobre una roca al costado de un sendero de montaña](/fotos/apacheta-negruyoq.jpg)
+
+*Apachetas sobre la roca en Negruyoq, al costado del sendero. Foto vía Wikimedia Commons.*
 
 ## El altar de la Pachamama
 
@@ -43,6 +49,10 @@ Las hay de todos los tamaños. Una de las más grandes que se conocen en los And
 ## Apacheta no es lo mismo que mojón
 
 En la montaña es fácil confundirlas con los mojones, esas torres de piedras más altas y angostas que se arman para marcar un sendero o un límite. La diferencia está en el sentido. El mojón señala el camino. La apacheta es un lugar sagrado, construido de a poco por todos los que pasaron.
+
+![Apacheta de piedras grandes en la cumbre de un cerro, con montañas al fondo](/fotos/apacheta-cerro-de-los-seis.jpg)
+
+*Apacheta en la cumbre del Cerro de los Seis. Foto vía Wikimedia Commons.*
 
 Para quienes salimos a la montaña, eso implica algunas cosas. No desarmar una apacheta ni sacarle piedras para hacer otra cosa. No llevarse las ofrendas, por más que parezcan basura. Y si uno decide sumar su piedra, hacerlo con el mismo respeto con que lo hicieron los que vinieron antes.
 
