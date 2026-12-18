@@ -1,6 +1,6 @@
 ---
-titulo: "Bienvenidos a Pared Sur: el salto a nuestra revista digital"
-bajada: "La nota inaugural de la web: quién está detrás de Pared Sur, qué vamos a contar y hacia dónde va esta revista digital independiente de montaña."
+titulo: "Bienvenidos a Pared Sur. El salto a nuestra revista digital"
+bajada: "La nota inaugural de la web. Quién está detrás de Pared Sur, qué vamos a contar y hacia dónde va esta revista digital independiente de montaña."
 seccion: editorial
 fecha: 2026-12-17
 autor: "Iván Paulinelli Jimenez"
@@ -18,7 +18,7 @@ Detrás de todo esto no hay una gran redacción ni un equipo gigante de producci
 
 Esta página web recién empieza a caminar, y la idea es que crezca a la par nuestra. De a poco va a ir sumando mejores herramientas, nuevas secciones y mejores cosas para que la experiencia de leer y navegar por acá sea cada vez más completa. Con el tiempo vamos a ir implementando novedades que ya tengo en la cabeza y que irán viendo la luz paso a paso.
 
-El objetivo siempre fue y sigue siendo bien claro: acercar el montañismo a más lugares, contar lo que se vive arriba y abajo de la huella, y compartirlo tanto desde los videos como desde la palabra escrita, que es lo que más me gusta hacer y el oficio que elijo todos los días, el periodismo.
+El objetivo siempre fue y sigue siendo bien claro. Acercar el montañismo a más lugares, contar lo que se vive arriba y abajo de la huella, y compartirlo tanto desde los videos como desde la palabra escrita, que es lo que más me gusta hacer y el oficio que elijo todos los días, el periodismo.
 
 Se viene un 2027 enorme por delante y ojalá lo podamos recorrer juntos. La idea es que sigan cada paso en la web y en las redes, que se sumen, que lean y que miren lo que voy preparando con tanto cariño.
 
