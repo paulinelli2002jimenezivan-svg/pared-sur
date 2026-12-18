@@ -16,7 +16,7 @@ export const SITIO = {
   youtube: 'https://www.youtube.com/@Cr%C3%B3nicasDelTanque',
   correo: 'paredsurmedio@gmail.com',
   // WhatsApp: número con código de país, sin + ni espacios (ej: 5493815551234). Vacío = no se muestra.
-  whatsapp: '',
+  whatsapp: '5493813391010',
 
   // Formulario de contacto: pegá acá la dirección que te dé Formspree
   // (ej: https://formspree.io/f/abcdwxyz). Si queda vacío, el botón abre el correo.

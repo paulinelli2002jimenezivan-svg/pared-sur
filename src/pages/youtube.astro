@@ -6,9 +6,9 @@ import { videosOrdenados, miniatura } from '../notas';
 
 const [primero, ...resto] = await videosOrdenados();
 ---
-<Base titulo="YouTube" descripcion="La montaña en video: expediciones, entrevistas y relatos del canal de Pared Sur." actual="youtube">
+<Base titulo="YouTube" descripcion="La montaña en video. Expediciones, historias y relatos del canal Crónicas del Tanque." actual="youtube">
   <main class="wrap">
-    <div class="sec-head split"><div><h1>YouTube</h1><p>La montaña en video: expediciones, entrevistas y relatos del canal de Pared Sur.</p></div>
+    <div class="sec-head split"><div><h1>YouTube</h1><p>La montaña en video. Expediciones, historias y relatos del canal Crónicas del Tanque.</p></div>
       <a class="btn" href={SITIO.youtube} target="_blank" rel="noopener">Suscribirme al canal</a></div>
 
     {!primero && <p class="empty">Los videos del canal van a aparecer acá muy pronto.</p>}
