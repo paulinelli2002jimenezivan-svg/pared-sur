@@ -1,7 +1,7 @@
 ---
 titulo: "Incahuasi, la revancha que se llevó el Niño"
 bajada: "Volvimos a la Puna catamarqueña por una cuenta pendiente con el Incahuasi. Tres amigos, una camioneta cargada hasta el techo y un pronóstico que no perdonó. La crónica de una expedición que terminó sin cumbre y con mucho para contar."
-seccion: expediciones
+seccion: cronicas
 fecha: 2026-12-18
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/incahuasi-portada-los-tres.jpg
@@ -100,8 +100,8 @@ Sé que esta crónica puede resultar un poco triste para quien esperaba una gran
 
 Las tormentas en alta montaña son muy peligrosas, y esta vez cayó muchísima nieve. Eso corta los caminos, tanto para nosotros a la hora de entrar a la montaña como para un equipo de rescate si algo sale mal allá arriba.
 
-![Tres piolets colgados de una pared de chapa en el refugio](/fotos/incahuasi-piolets-las-grutas.jpg)
+![Tres piquetas colgadas de una pared de chapa en el refugio](/fotos/incahuasi-piquetas-las-grutas.jpg)
 
-*Los piolets colgados en Las Grutas. Esta vez se quedaron esperando. Foto de Iván Paulinelli Jimenez.*
+*Las piquetas colgadas en Las Grutas. Esta vez se quedaron esperando. Foto de Iván Paulinelli Jimenez.*
 
 Aun así, volvimos a Tucumán pensando en el próximo viaje. En enero vamos a Mendoza, y de esa salida también va a haber crónica. Espero que hayan disfrutado este primer relato del Incahuasi, el San Francisco y el Niño, que esta vez no nos dio ni la chance de pelear.
