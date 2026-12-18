@@ -14,7 +14,7 @@ interface Props {
 const { titulo, descripcion = SITIO.descripcion, imagen, actual, pieCompleto = false, pieSinMargen = false, tipo = 'website' } = Astro.props;
 const tituloCompleto = titulo ? `${titulo} · ${SITIO.nombre}` : `${SITIO.nombre}, ${SITIO.bajada.toLowerCase()}`;
 const canonica = new URL(Astro.url.pathname, Astro.site);
-const imagenAbs = imagen ? new URL(imagen, Astro.site).href : undefined;
+const imagenAbs = new URL(imagen || '/marca/pared-sur-compartir.png', Astro.site).href;
 const anio = new Date().getFullYear();
 ---
 <!DOCTYPE html>
@@ -37,8 +37,9 @@ const anio = new Date().getFullYear();
   <meta property="og:title" content={titulo ?? SITIO.nombre}>
   <meta property="og:description" content={descripcion}>
   <meta property="og:url" content={canonica}>
-  {imagenAbs && <meta property="og:image" content={imagenAbs}>}
-  <meta name="twitter:card" content={imagenAbs ? 'summary_large_image' : 'summary'}>
+  <meta property="og:image" content={imagenAbs}>
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'NewsMediaOrganization',name:'Pared Sur',url:'https://www.paredsur.com.ar',logo:'https://www.paredsur.com.ar/marca/pared-sur-logo.png',sameAs:[SITIO.instagram,SITIO.youtube]})} />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -46,7 +47,7 @@ const anio = new Date().getFullYear();
 </head>
 <body>
   <header class="site-head"><div class="wrap">
-    <a class="logo" href="/">PARED SUR</a>
+    <a class="logo" href="/" aria-label="Pared Sur, inicio"><svg class="marca" viewBox="0 0 100 80" aria-hidden="true"><polygon class="m-l" points="0,80 50,0 100,80"/><polygon class="m-r" points="50,0 100,80 50,80"/></svg><span>PARED SUR</span></a>
     <nav class="site-nav" aria-label="Secciones">
       {SECCIONES.map((s) => <a href={`/${s.slug}`} aria-current={actual === s.slug ? 'page' : undefined}>{s.nombre}</a>)}
       <a href="/youtube" aria-current={actual === 'youtube' ? 'page' : undefined}>YouTube</a>
@@ -56,7 +57,7 @@ const anio = new Date().getFullYear();
   <slot />
 
   <footer class:list={['site-foot', { flush: pieSinMargen }]}><div class="wrap">
-    <div><div class="logo">PARED SUR</div><p>{SITIO.descripcion}</p></div>
+    <div><div class="logo"><svg class="marca" viewBox="0 0 100 80" aria-hidden="true"><polygon class="m-l" points="0,80 50,0 100,80"/><polygon class="m-r" points="50,0 100,80 50,80"/></svg><span>PARED SUR</span></div><p>{SITIO.descripcion}</p></div>
     <ul>
       <li><a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a></li>
       <li><a href={SITIO.youtube} target="_blank" rel="noopener">YouTube</a></li>

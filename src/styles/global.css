@@ -229,3 +229,11 @@ figcaption{font-size:13px;color:var(--ink2);margin-top:8px;line-height:1.5}
 .newsletter-nota .newsletter .row-form{grid-template-columns:minmax(0,1fr)}
 .newsletter-nota .newsletter .ml-form-embedWrapper{padding:0 28px}
 @media (max-width:760px){.newsletter .row-form{grid-template-columns:minmax(0,1fr)}}
+
+/* Logo */
+.logo{display:inline-flex;align-items:center;gap:12px}
+.logo .marca{width:30px;height:24px;flex:none}
+.marca .m-l{fill:currentColor;opacity:.3}
+.marca .m-r{fill:currentColor}
+.site-foot .logo .marca{width:34px;height:27px}
+.site-head .marca .m-l{fill:var(--line);opacity:1}
