@@ -8,7 +8,7 @@
 
 titulo: "Título de la nota"
 bajada: "La bajada resume la historia en dos o tres líneas."
-seccion: cronicas            # cronicas · cultura · historia · rutas
+seccion: cronicas            # actualidad · cronicas · cultura · historia · rutas
 fecha: 2026-12-17            # año-mes-día
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/nombre-de-la-foto.jpg   # guardá la foto en public/fotos/ (o borrá esta línea)

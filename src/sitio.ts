@@ -38,6 +38,7 @@ export const SITIO = {
 };
 
 export const SECCIONES = [
+  { slug: 'actualidad', nombre: 'Actualidad', corta: 'Lo que pasa en el montañismo cada semana', larga: 'Noticias, expediciones, récords y novedades del montañismo en Argentina y en el mundo.' },
   { slug: 'cronicas', nombre: 'Crónicas', corta: 'Relatos en primera persona', larga: 'Relatos en primera persona sobre cumbres, caminatas y vida en la montaña.' },
   { slug: 'cultura', nombre: 'Cultura', corta: 'Quienes trabajan en la montaña, sus oficios y tradiciones', larga: 'Gente, oficios y tradiciones de quienes viven y trabajan en la montaña.' },
   { slug: 'historia', nombre: 'Historia', corta: 'Cumbres del mundo, pioneros y primeras ascensiones', larga: 'Cumbres, pioneros y primeras ascensiones que marcaron el montañismo.' },

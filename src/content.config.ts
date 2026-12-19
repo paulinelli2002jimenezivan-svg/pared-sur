@@ -7,7 +7,7 @@ const notas = defineCollection({
   schema: z.object({
     titulo: z.string(),
     bajada: z.string(),
-    seccion: z.enum(['cronicas', 'cultura', 'historia', 'rutas', 'editorial']),
+    seccion: z.enum(['actualidad', 'cronicas', 'cultura', 'historia', 'rutas', 'editorial']),
     fecha: z.coerce.date(),
     autor: z.string().default('Iván Paulinelli Jimenez'),
     portada: z.string().optional(),
