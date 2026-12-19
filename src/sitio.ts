@@ -8,7 +8,7 @@ export const SITIO = {
   bajada: 'Crónicas, cultura e historias de montañas',
   descripcion: 'Medio digital independiente de montaña.',
   autor: 'Iván Paulinelli Jimenez',
-  autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
+  autorBio: 'Periodista y montañista argentino. Dirige Pared Sur.',
   autorFoto: '/fotos/ivan-paulinelli-jimenez-2.jpg',
 
   // Redes y contacto (reemplazá por los reales)
