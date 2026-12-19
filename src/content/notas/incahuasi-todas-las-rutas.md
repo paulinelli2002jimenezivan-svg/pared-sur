@@ -115,7 +115,6 @@ En enero de 2018 el argentino Diego Cavassa abrió una línea nueva por la cara 
 - **Usá GPS.** Las huellas se pierden fácil en los valles anchos y en la meseta cumbrera.
 - **Bastones y crampones.** Los bastones ayudan mucho en el pedrero suelto. Los crampones y la piqueta hacen falta si hay nieve dura o en las rutas con neveros.
 - **Revisá el paso.** El horario y la habilitación del Paso San Francisco cambian según la época y el clima. Conviene consultarlo antes de viajar.
-- **Contratá un seguro** que cubra rescate y evacuación, porque estás en una de las zonas más remotas de la cordillera.
 
 Para emergencias del lado argentino, Gendarmería Nacional en el Paso San Francisco atiende al 3834-430210.
 
