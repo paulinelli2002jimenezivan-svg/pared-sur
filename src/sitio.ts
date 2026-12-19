@@ -9,7 +9,7 @@ export const SITIO = {
   descripcion: 'Medio digital independiente de montaña.',
   autor: 'Iván Paulinelli Jimenez',
   autorBio: 'Periodista, fotógrafo y montañista argentino. Dirige Pared Sur.',
-  autorFoto: '/fotos/ivan-paulinelli-jimenez.jpg',
+  autorFoto: '/fotos/ivan-paulinelli-jimenez-2.jpg',
 
   // Redes y contacto (reemplazá por los reales)
   instagram: 'https://www.instagram.com/las_cronicasdeltanque/',
