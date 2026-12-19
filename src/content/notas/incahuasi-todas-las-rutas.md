@@ -4,6 +4,8 @@ bajada: "Ocho rutas documentadas llevan a la cumbre de este seismil de la Puna, 
 seccion: rutas
 fecha: 2026-12-19
 autor: "Iván Paulinelli Jimenez"
+portada: /fotos/incahuasi-rutas-portada.jpg
+epigrafe: "El autor señala el Incahuasi desde la ruta 60, camino al Paso San Francisco."
 destacada: false
 borrador: false
 ---
