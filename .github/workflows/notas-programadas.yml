@@ -1,0 +1,29 @@
+name: Publicar notas programadas
+
+on:
+  schedule:
+    - cron: '5 * * * *'   # cada hora, a los 5 minutos
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Buscar notas que ya llegaron a su hora
+        run: node scripts/notas-programadas.mjs
+      - name: Avisar a Vercel (subir el registro si cambió)
+        run: |
+          if [ -n "$(git status --porcelain scripts/programadas-publicadas.txt)" ]; then
+            git config user.name "Pared Sur"
+            git config user.email "paredsurmedio@gmail.com"
+            git add scripts/programadas-publicadas.txt
+            git commit -m "Publica nota programada"
+            git push
+          fi

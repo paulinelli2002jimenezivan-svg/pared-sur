@@ -46,3 +46,9 @@ Copiá `plantillas/video.md` en `src/content/videos/`, pegá el link de YouTube,
 ## Probar en tu compu (opcional)
 
 Con Node.js instalado: `npm install` y después `npm run dev`. Abrí http://localhost:4321
+
+## Notas programadas
+
+Una nota con fecha y hora futura queda programada. No aparece en la web hasta que llega ese momento.
+Escribí la fecha con la hora argentina, por ejemplo `fecha: 2026-12-22T09:00:00-03:00`.
+Cada hora, una tarea automática de GitHub (`.github/workflows/notas-programadas.yml`) revisa si alguna nota llegó a su hora y, si es así, hace que Vercel vuelva a armar la web. La nota puede tardar hasta una hora en aparecer.

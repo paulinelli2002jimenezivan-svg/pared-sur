@@ -9,7 +9,7 @@
 titulo: "Título de la nota"
 bajada: "La bajada resume la historia en dos o tres líneas."
 seccion: cronicas            # actualidad · cronicas · cultura · historia · rutas
-fecha: 2026-12-17            # año-mes-día
+fecha: 2026-12-17            # año-mes-día. Para programarla, poné fecha y hora futura, por ejemplo 2026-12-22T09:00:00-03:00 (sale sola a esa hora, con hasta una hora de demora)
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/nombre-de-la-foto.jpg   # guardá la foto en public/fotos/ (o borrá esta línea)
 epigrafe: "Lugar de la foto. Foto: Iván Paulinelli Jimenez."

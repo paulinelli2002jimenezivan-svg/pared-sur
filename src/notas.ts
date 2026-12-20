@@ -1,8 +1,10 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
-// Todas las notas publicadas (sin borradores), de la más nueva a la más vieja.
+// Todas las notas publicadas (sin borradores ni programadas a futuro), de la más nueva a la más vieja.
+// Una nota con fecha futura queda programada: aparece sola cuando llega su fecha y hora.
 export async function notasPublicadas(): Promise<CollectionEntry<'notas'>[]> {
-  const todas = await getCollection('notas', ({ data }) => !data.borrador);
+  const ahora = new Date();
+  const todas = await getCollection('notas', ({ data }) => !data.borrador && data.fecha <= ahora);
   return todas.sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
 }
 

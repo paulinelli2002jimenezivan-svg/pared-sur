@@ -60,4 +60,8 @@ export const TODAS_LAS_SECCIONES = [...SECCIONES, ...SECCIONES_OCULTAS];
 export const seccion = (slug: string) => TODAS_LAS_SECCIONES.find((s) => s.slug === slug)!;
 
 export const fecha = (d: Date) =>
-  d.toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  d.toLocaleDateString('es-AR', {
+    day: 'numeric', month: 'long', year: 'numeric',
+    // fecha sola (sin hora) se guarda a las 00:00 UTC; con hora, se muestra en hora argentina
+    timeZone: d.getUTCHours() || d.getUTCMinutes() ? 'America/Argentina/Buenos_Aires' : 'UTC',
+  });
