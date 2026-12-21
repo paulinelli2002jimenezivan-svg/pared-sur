@@ -49,7 +49,7 @@ const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${d.titulo} ${url}`)
           <button type="button" data-copiar={url}>Copiar link</button>
         </div>
         <div class="author"><div class="avatar" aria-hidden="true">{d.autor === SITIO.autor && SITIO.autorFoto ? <img src={SITIO.autorFoto} alt="" /> : iniciales}</div><p><b>{d.autor}</b><br>{bio}</p></div>
-        <div class="newsletter-nota"><Newsletter /></div>
+        {SITIO.newsletterActivo && <div class="newsletter-nota"><Newsletter /></div>}
       </div>
     </article>
 

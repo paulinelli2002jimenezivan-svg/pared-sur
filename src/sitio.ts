@@ -25,6 +25,8 @@ export const SITIO = {
   // Suscripción por correo: dirección del formulario de tu servicio de newsletter.
   // Si queda vacío, ese bloque no se muestra en el pie.
   formularioNewsletter: '',
+  // Muestra el formulario de suscripción (MailerLite) en la portada y al final de las notas.
+  newsletterActivo: false,
 
   // Foto grande de la portada (guardala en public/fotos/). Vacío = dibujo de montañas.
   fotoPortada: '/fotos/portada-ascenso.jpg',
