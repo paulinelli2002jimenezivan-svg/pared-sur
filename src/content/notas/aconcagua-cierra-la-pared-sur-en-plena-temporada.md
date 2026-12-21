@@ -2,7 +2,7 @@
 titulo: "El Aconcagua cierra su Pared Sur en plena temporada"
 bajada: "Mendoza prohibió escalar la cara más difícil del techo de América entre el 20 de diciembre y el 1 de febrero. La medida alcanza también al esquí en glaciares, el parapente y el salto BASE, y se va a repetir cada verano."
 seccion: actualidad
-fecha: 2026-12-18
+fecha: 2026-12-21T09:50:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/aconcagua-pared-sur-nubes.jpg
 epigrafe: "La cumbre del Aconcagua asoma entre las nubes, sobre parte de la Pared Sur. Foto: Iván Paulinelli Jimenez."

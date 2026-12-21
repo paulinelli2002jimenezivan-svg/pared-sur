@@ -2,7 +2,7 @@
 titulo: "Incahuasi, la revancha que se llevó el Niño"
 bajada: "Volvimos a la Puna catamarqueña por una cuenta pendiente con el Incahuasi. Tres amigos, una camioneta cargada hasta el techo y un pronóstico que no perdonó. La crónica de una expedición que terminó sin cumbre y con mucho para contar."
 seccion: cronicas
-fecha: 2026-12-18
+fecha: 2026-12-21T09:30:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/incahuasi-portada-los-tres.jpg
 epigrafe: "Diego Cruz, Mauricio Villagra e Iván Paulinelli Jimenez sobre la Ruta 60, frente a Las Grutas y con la montaña recién nevada detrás."

@@ -2,7 +2,7 @@
 titulo: "Bienvenidos a Pared Sur. El salto a nuestro medio digital"
 bajada: "La nota inaugural de la web. Quién está detrás de Pared Sur, qué vamos a contar y hacia dónde va este medio digital independiente de montaña."
 seccion: editorial
-fecha: 2026-12-17
+fecha: 2026-12-21T09:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/presentacion-montana.jpg
 epigrafe: "El Aconcagua al atardecer. Foto: Iván Paulinelli Jimenez."

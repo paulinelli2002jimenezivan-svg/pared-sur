@@ -2,7 +2,7 @@
 titulo: "Apachetas, las piedras que guardan el camino"
 bajada: "En los abras del norte argentino, una pila de piedras recibe a quien llega. Qué son las apachetas, de dónde vienen y por qué todavía hoy los caminantes dejan una piedra, un poco de coca o un trago antes de seguir."
 seccion: cultura
-fecha: 2026-12-18
+fecha: 2026-12-21T09:10:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/apacheta-patapampa-colca.jpg
 epigrafe: "Apacheta en el sector de Patapampa, en el valle del Colca, Perú. Foto vía Wikimedia Commons."

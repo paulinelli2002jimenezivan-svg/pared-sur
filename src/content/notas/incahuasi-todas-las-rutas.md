@@ -2,7 +2,7 @@
 titulo: "Incahuasi, todas las rutas a la casa del inca"
 bajada: "Ocho rutas documentadas llevan a la cumbre de este seismil de la Puna, cinco desde Catamarca y tres desde Chile. Cómo se llega, qué permisos hacen falta en 2026 y por dónde sube cada una."
 seccion: rutas
-fecha: 2026-12-19
+fecha: 2026-12-21T09:40:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/incahuasi-rutas-portada.jpg
 epigrafe: "El autor señala el Incahuasi desde la ruta 60, camino al Paso San Francisco."
