@@ -4,6 +4,8 @@ bajada: "En enero de 1965 Carlos Comesaña y José Luis Fonrouge abrieron una l�
 seccion: historia
 fecha: 2026-12-22T11:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
+portada: /fotos/fitz-roy-pared-oeste-supercanaleta.jpg
+epigrafe: "La pared oeste del cerro Fitz Roy. A la derecha se destaca la Supercanaleta. Foto publicada por el Centro Cultural Argentino de Montaña."
 destacada: false
 borrador: false
 ---
@@ -22,13 +24,25 @@ Llegar hasta su base ya es un logro. Intentarla es otro. Hacer cumbre, mucho má
 
 En enero de 1965 Carlos Comesaña, de 24 años, y José Luis Fonrouge, de 23, protagonizaron la primera ascensión argentina y segunda absoluta al cerro Fitz Roy, por la pared oeste, abriendo la Supercanaleta en estilo alpino. Eran integrantes del Centro Andino Buenos Aires y viajaron junto a Antonio Misson, Martín Donovan y Jorge Ruiz Luque, que los acompañaron como apoyo.
 
+![Retratos de José Luis Fonrouge y Carlos Comesaña en 1965](/fotos/fitz-roy-1965-fonrouge-comesana.jpg)
+
+*A la izquierda José Luis Fonrouge y a la derecha Carlos E. Comesaña. Foto revista Camping, N° 3, junio de 1965.*
+
 El grupo salió de Buenos Aires el 22 de diciembre de 1964 y recorrió unos 3.500 kilómetros hasta la cordillera, pasando por Río Gallegos, Piedrabuena y el valle del río de las Vueltas. Entre el 7 y el 10 de enero, en medio de una tormenta, levantaron un refugio de troncos en Piedra del Fraile, junto al río Eléctrico, que fue su campamento base.
 
 Antes de ir por el Fitz Roy sumaron experiencia en el macizo. El 11 y el 12 de enero escalaron la Aguja Guillaumet y el 13 descansaron. La decisión ya estaba tomada. Iban a atacar la pared sin cuerdas fijas previas, cargando todo lo necesario y sin posibilidad de una retirada fácil. Para toda la escalada llevaban dieciséis clavos, dos cuñas de madera y un solo tornillo de hielo.
 
+![Silueta de José Luis Fonrouge con una soga y una piqueta sobre una pendiente de nieve al atardecer](/fotos/fitz-roy-1965-fonrouge-aproximacion.jpg)
+
+*José Luis Fonrouge durante la aproximación. Foto publicada por el Centro Cultural Argentino de Montaña.*
+
 ## Tres días en la pared
 
 El 14 de enero el tiempo mejoró. Comesaña y Fonrouge salieron del campamento base por la tarde y pasaron la primera noche en la rimaya, al pie de la pared.
+
+![Croquis de la ruta de ascenso por la Supercanaleta con los tres vivacs marcados](/fotos/fitz-roy-1965-croquis-ruta.jpg)
+
+*Croquis de la ruta por la pared oeste, publicado en 1965. Los círculos marcan los vivacs del 14, el 15 y el 16 de enero.*
 
 El 15 entraron en la Supercanaleta, la enorme grieta de nieve y hielo que corta la cara oeste. Avanzaron por pendientes de hielo de hasta 50 grados, expuestos a la caída de piedras y a las avalanchas que bajaban por la canaleta de la izquierda. Más arriba la línea dejaba el hielo y se metía en la roca, buscando los puntos débiles de la pared. Ahí llegaron los tramos de escalada artificial, lentos y agotadores. Cerca de las 22 armaron el segundo vivac colgados en hamacas, en plena pared.
 
