@@ -49,9 +49,17 @@ Es un caso que muestra que la toponimia no es solo historia. Recuperar el nombre
 
 ## Incahuasi, la casa del inca
 
+![El volcán Incahuasi con nieve en sus laderas, sobre la Puna](/fotos/cerros-incahuasi.jpg)
+
+*El volcán Incahuasi, en la Puna de Atacama. Foto Gino Lucas Turra, Wikimedia Commons, CC BY-SA 3.0.*
+
 En la Puna catamarqueña, sobre el límite con Chile, el Incahuasi lleva un nombre que no necesita mucha explicación. Inca y huasi, la casa del inca. No es una metáfora. Cerca de su cumbre, a más de 6.600 metros, se conservan las ruinas de un adoratorio incaico, uno de los sitios arqueológicos más altos del mundo. Los incas subieron a esta montaña siglos antes que cualquier andinista moderno, y el nombre quedó como testimonio.
 
 ## Llullaillaco, el agua que engaña
+
+![El Llullaillaco iluminado de rojo por el atardecer](/fotos/cerros-llullaillaco.jpg)
+
+*El Llullaillaco al atardecer. Foto Lion Hirth, Wikimedia Commons, dominio público.*
 
 En la frontera de Salta con Chile, el Llullaillaco tiene uno de los nombres más curiosos de la cordillera. Viene del quechua llulla, que significa mentira o engaño, y yaku o llaco, agua. El agua engañosa.
 
@@ -59,15 +67,27 @@ La explicación más aceptada es que la nieve de sus laderas se derrite, corre u
 
 ## Aconcagua, un nombre con muchos dueños
 
+![La cumbre del Aconcagua asomando entre las nubes](/fotos/aconcagua-pared-sur-nubes.jpg)
+
+*El Aconcagua entre las nubes. Foto Iván Paulinelli Jimenez.*
+
 Ni siquiera el techo de América tiene un significado seguro. Según una teoría viene del mapudungun, la lengua mapuche, y se refería al río Aconcagua, el que viene del otro lado, porque corre hacia el Pacífico. Otra lo lleva al quechua, Ackon Cahuak, el centinela de piedra, o en otra versión el centinela blanco. Hay quienes proponen un origen aymara que se traduciría como monte nevado.
 
 Ninguna se pudo comprobar del todo, y quizás por eso el Aconcagua sigue teniendo algo de misterio aun siendo una de las montañas más visitadas del país.
 
 ## Pissis y Ojos del Salado, nombres que vinieron de afuera
 
+![El monte Pissis cubierto de nieve, con una nube de viento sobre la cumbre](/fotos/cerros-pissis.jpg)
+
+*El monte Pissis. Foto Alex1jas, Wikimedia Commons, CC BY-SA 4.0.*
+
 No todos los nombres son originarios. El monte Pissis, uno de los seismiles más altos de los Andes, se conocía antes como Pillanhuasi y como Nacimientos del Jagüé. Su nombre actual se lo puso en 1885 una comisión chilena de exploración en homenaje a Pierre Joseph Aimé Pissis, un geógrafo francés que trabajó para el gobierno de Chile.
 
 El Ojos del Salado, considerado el volcán más alto del mundo, tiene un nombre en castellano. Según la explicación más difundida, alude a los ojos de agua que dan origen al río Salado, al pie de la montaña. Es un nombre de arrieros y exploradores, pensado más para orientarse que para contar una historia.
+
+![El Ojos del Salado con nieve, visto desde la Puna](/fotos/cerros-ojos.jpg)
+
+*El Ojos del Salado. Foto sergejf, Wikimedia Commons, CC BY-SA 2.0.*
 
 ## Escuchar a las montañas
 
