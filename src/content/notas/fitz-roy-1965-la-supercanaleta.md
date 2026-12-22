@@ -5,7 +5,7 @@ seccion: historia
 fecha: 2026-12-22T11:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/fitz-roy-pared-oeste-supercanaleta.jpg
-epigrafe: "La pared oeste del cerro Fitz Roy. A la derecha se destaca la Supercanaleta. Foto publicada por el Centro Cultural Argentino de Montaña."
+epigrafe: "La pared oeste del cerro Fitz Roy. A la derecha se destaca la Supercanaleta. Foto gentileza del Centro Cultural Argentino de Montaña (CCAM)."
 destacada: false
 borrador: false
 ---
@@ -26,7 +26,7 @@ En enero de 1965 Carlos Comesaña, de 24 años, y José Luis Fonrouge, de 23, pr
 
 ![Retratos de José Luis Fonrouge y Carlos Comesaña en 1965](/fotos/fitz-roy-1965-fonrouge-comesana.jpg)
 
-*A la izquierda José Luis Fonrouge y a la derecha Carlos E. Comesaña. Foto revista Camping, N° 3, junio de 1965.*
+*A la izquierda José Luis Fonrouge y a la derecha Carlos E. Comesaña. Foto revista Camping, N° 3, junio de 1965. Gentileza del Centro Cultural Argentino de Montaña (CCAM).*
 
 El grupo salió de Buenos Aires el 22 de diciembre de 1964 y recorrió unos 3.500 kilómetros hasta la cordillera, pasando por Río Gallegos, Piedrabuena y el valle del río de las Vueltas. Entre el 7 y el 10 de enero, en medio de una tormenta, levantaron un refugio de troncos en Piedra del Fraile, junto al río Eléctrico, que fue su campamento base.
 
@@ -34,7 +34,7 @@ Antes de ir por el Fitz Roy sumaron experiencia en el macizo. El 11 y el 12 de e
 
 ![Silueta de José Luis Fonrouge con una soga y una piqueta sobre una pendiente de nieve al atardecer](/fotos/fitz-roy-1965-fonrouge-aproximacion.jpg)
 
-*José Luis Fonrouge durante la aproximación. Foto publicada por el Centro Cultural Argentino de Montaña.*
+*José Luis Fonrouge durante la aproximación. Foto gentileza del Centro Cultural Argentino de Montaña (CCAM).*
 
 ## Tres días en la pared
 
@@ -42,7 +42,7 @@ El 14 de enero el tiempo mejoró. Comesaña y Fonrouge salieron del campamento b
 
 ![Croquis de la ruta de ascenso por la Supercanaleta con los tres vivacs marcados](/fotos/fitz-roy-1965-croquis-ruta.jpg)
 
-*Croquis de la ruta por la pared oeste, publicado en 1965. Los círculos marcan los vivacs del 14, el 15 y el 16 de enero.*
+*Croquis de la ruta por la pared oeste, publicado en la revista Camping en 1965. Los círculos marcan los vivacs del 14, el 15 y el 16 de enero. Gentileza del Centro Cultural Argentino de Montaña (CCAM).*
 
 El 15 entraron en la Supercanaleta, la enorme grieta de nieve y hielo que corta la cara oeste. Avanzaron por pendientes de hielo de hasta 50 grados, expuestos a la caída de piedras y a las avalanchas que bajaban por la canaleta de la izquierda. Más arriba la línea dejaba el hielo y se metía en la roca, buscando los puntos débiles de la pared. Ahí llegaron los tramos de escalada artificial, lentos y agotadores. Cerca de las 22 armaron el segundo vivac colgados en hamacas, en plena pared.
 
@@ -68,4 +68,4 @@ La siguieron escaladores de todo el mundo. En 2002 el estadounidense Dean Potter
 
 En enero de 2025 se cumplieron sesenta años de aquella cordada. El refugio de troncos ya no está, las técnicas cambiaron y el Chaltén se volvió un pueblo lleno de escaladores. Pero cada temporada alguien mira la cara oeste del Fitz Roy, ve esa línea blanca que la corta de abajo hacia arriba y piensa en los dos argentinos que la subieron primero.
 
-*Fuentes. José Luis Fonrouge y Carlos Comesaña, relato publicado en la revista Camping (1965) y reeditado por el Centro Cultural Argentino de Montaña. Pataclimb, Planetmountain y Wikipedia.*
+*Fuentes. José Luis Fonrouge y Carlos Comesaña, relato publicado en la revista Camping (1965) y reeditado por el Centro Cultural Argentino de Montaña (CCAM), que además cedió las fotos y el croquis de esta nota. Pataclimb, Planetmountain y Wikipedia.*
