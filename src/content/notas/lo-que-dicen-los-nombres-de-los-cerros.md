@@ -2,7 +2,7 @@
 titulo: "Lo que dicen los nombres de los cerros"
 bajada: "Aconquija, Ñuñorco, Llullaillaco, Incahuasi. Detrás de cada nombre hay una lengua, una forma de mirar el paisaje y, muchas veces, una historia que casi se pierde. Un recorrido por los cerros del norte y lo que significan."
 seccion: cultura
-fecha: 2026-12-22T12:00:00-03:00
+fecha: 2026-12-22T11:20:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/portada-ascenso.jpg
 epigrafe: "Maximiliano Marcone en el cerro El Bolsón, en las sierras del Aconquija, Tucumán. Foto Iván Paulinelli Jimenez."
