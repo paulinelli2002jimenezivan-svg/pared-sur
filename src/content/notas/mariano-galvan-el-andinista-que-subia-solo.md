@@ -2,10 +2,10 @@
 titulo: "Mariano Galván, el andinista que subía solo"
 bajada: "Nació frente al mar en Trelew y empezó a escalar a los 25 años. En poco más de una década hizo siete ochomiles sin oxígeno, marcó el mejor tiempo latinoamericano en la Pared Sur del Aconcagua y se convirtió en el rescatista al que todos llamaban. La historia de uno de los más grandes montañistas argentinos."
 seccion: historia
-fecha: 2026-12-22T17:55:00-03:00
+fecha: 2026-12-23T10:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/galvan-altura.jpg
-epigrafe: "Mariano Galván en la montaña."
+epigrafe: "Mariano Galván en la montaña. Foto de autor desconocido, difundida en internet."
 destacada: false
 borrador: false
 ---
@@ -14,7 +14,7 @@ Mariano Galván nació en 1980 en Trelew, Chubut, a nivel del mar. Durante años
 
 ![Retrato de Mariano Galván con gorra y campera roja](/fotos/galvan-retrato.jpg)
 
-*Mariano Galván.*
+*Mariano Galván. Foto de autor desconocido, difundida en internet.*
 
 A los 25 años dejó todo y se fue a Mendoza. Ahí empezó a escalar y encontró su lugar en las montañas mendocinas, del Cordón del Plata al Aconcagua, donde terminó trabajando como guía profesional de alta montaña. En poco más de diez años pasó de no conocer la montaña a ser uno de los andinistas e himalayistas más respetados del país.
 
@@ -30,7 +30,7 @@ Mientras trabajaba como guía, Galván empezó a viajar al Himalaya y al Karakó
 
 ![Mariano Galván con casco revisando su equipo en la montaña](/fotos/galvan-casco.jpg)
 
-*Mariano Galván durante una escalada.*
+*Mariano Galván durante una escalada. Foto de autor desconocido, difundida en internet.*
 
 El primero fue el Lhotse, en 2011. Al año siguiente, el 19 de mayo de 2012, llegó a la cumbre del Everest sin oxígeno, sin sherpas y sin compañeros. Era el segundo argentino en lograrlo, después de Heber Oroña en 1999. "El estilo que uno utiliza para subir es más importante que la cumbre en sí", dijo después.
 
@@ -54,7 +54,7 @@ En otoño de 2016 fueron al Manaslu para intentar una línea nueva por la cara n
 
 ![Mariano Galván abrigado dentro de una carpa de altura](/fotos/galvan-carpa.jpg)
 
-*Mariano Galván dentro de la carpa, en una de sus expediciones.*
+*Mariano Galván dentro de la carpa, en una de sus expediciones. Foto de autor desconocido, difundida en internet.*
 
 No se rindieron. Los dos subieron después por la ruta normal y llegaron a la cumbre el mismo 4 de octubre. Galván lo hizo en un ataque continuo de 48 horas desde el campamento base, y Zerain se lo cruzó en la bajada, cuando él todavía estaba subiendo.
 
