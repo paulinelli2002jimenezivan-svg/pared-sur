@@ -16,7 +16,7 @@ Mariano Galván nació en 1980 en Trelew, Chubut, a nivel del mar. Durante años
 
 *Mariano Galván.*
 
-A los 25 años dejó todo y se fue a Mendoza. Ahí empezó a escalar y encontró su lugar en las montañas mendocinas, del Cordón del Plata al Aconcagua, donde terminó trabajando como guía profesional de alta montaña. En poco más de diez años pasó de no conocer la montaña a ser uno de los alpinistas más respetados del país.
+A los 25 años dejó todo y se fue a Mendoza. Ahí empezó a escalar y encontró su lugar en las montañas mendocinas, del Cordón del Plata al Aconcagua, donde terminó trabajando como guía profesional de alta montaña. En poco más de diez años pasó de no conocer la montaña a ser uno de los andinistas e himalayistas más respetados del país.
 
 ## La Pared Sur en 34 horas
 
@@ -60,7 +60,7 @@ No se rindieron. Los dos subieron después por la ruta normal y llegaron a la cu
 
 ## El rescatista al que todos llamaban
 
-En el Aconcagua y en toda la cordillera, Galván era también el que salía a buscar a los que no volvían. Cada temporada se sumaba a rescates, y su nombre aparecía cada vez que una búsqueda se volvía imposible. En 2013, durante su expedición a los Gasherbrum, se unió a la búsqueda de cuatro alpinistas españoles perdidos por encima de los 7.000 metros. Según contó La Gaceta, encontró a tres sin vida y ayudó a bajar con vida al cuarto.
+En el Aconcagua y en toda la cordillera, Galván era también el que salía a buscar a los que no volvían. Cada temporada se sumaba a rescates, y su nombre aparecía cada vez que una búsqueda se volvía imposible. En 2013, durante su expedición a los Gasherbrum, se unió a la búsqueda de cuatro montañistas españoles perdidos por encima de los 7.000 metros. Según contó La Gaceta, encontró a tres sin vida y ayudó a bajar con vida al cuarto.
 
 El rescate que más se recuerda fue en el volcán Tres Cruces, en la frontera de Catamarca con Chile. En marzo de 2015 desapareció ahí el indio Malli Mastan Babu, famoso por haber completado las siete cumbres más altas de los continentes en tiempo récord. Hernán Parajón, de la Fundación Cumbres Andinas, coordinó la búsqueda y llamó a Galván.
 
@@ -70,7 +70,7 @@ Registró el lugar con fotos y GPS antes de que oscureciera y pasó la noche sol
 
 ## La arista Mazeno
 
-En junio de 2017 Galván y Zerain fueron por su proyecto más ambicioso, la arista Mazeno del Nanga Parbat, en Pakistán. Son unos 13 kilómetros de cresta que suben por encima de los 7.000 metros antes de llegar a la cumbre, de 8.125 metros. Durante décadas fue uno de los grandes problemas sin resolver del Himalaya. La intentaron algunos de los mejores alpinistas del mundo, y recién en 2012 los británicos Sandy Allan y Rick Allen lograron completarla hasta la cima.
+En junio de 2017 Galván y Zerain fueron por su proyecto más ambicioso, la arista Mazeno del Nanga Parbat, en Pakistán. Son unos 13 kilómetros de cresta que suben por encima de los 7.000 metros antes de llegar a la cumbre, de 8.125 metros. Durante décadas fue uno de los grandes problemas sin resolver del Himalaya. La intentaron algunos de los mejores himalayistas del mundo, y recién en 2012 los británicos Sandy Allan y Rick Allen lograron completarla hasta la cima.
 
 Galván y Zerain querían hacer la segunda ascensión, en estilo alpino y sin oxígeno. Llegaron bien aclimatados. Zerain venía de subir el Annapurna y Galván había estado guiando en el Lhotse. Llegaron al campamento base el 15 de junio y empezaron la escalada pocos días después.
 
@@ -80,6 +80,6 @@ El 24 de junio se perdió el contacto. Estaban en la arista, por encima de los 6
 
 Hubo quienes lo llamaron el Messi del montañismo argentino. Más allá de las cumbres, quienes lo conocieron recuerdan su forma de estar en la montaña, su generosidad en los rescates y una libertad que se notaba en todo lo que hacía.
 
-El 4 de agosto de 2019, en el Día del Montañés, el Club Andinista Mendoza colocó una placa en su memoria en Piedra Grande, en el Cordón del Plata, en las montañas donde había hecho su carrera de guía y rescatista. Cada temporada, cientos de andinistas pasan junto a ella camino a las cumbres que él subió primero, cuando todavía era un buzo de Trelew que quería conocer la montaña.
+El domingo 4 de agosto de 2019, en los festejos por el Día del Montañista, el Club Andinista Mendoza colocó una placa en su memoria en Piedra Grande, en el Cordón del Plata, en las montañas donde había hecho su carrera de guía y rescatista. Cada temporada, cientos de andinistas pasan junto a ella camino a las mismas cumbres donde empezó todo para aquel buzo de Trelew que un día quiso conocer la montaña.
 
 *Fuentes. La Gaceta, Los Andes, La Nación, Diario Panorama, Diario Jornada, Cumbres Mountain Magazine, Centro Cultural Argentino de Montaña, Alpinist, British Mountaineering Council, ExplorersWeb, Himalayan Database, Gobierno de Mendoza y Dawn.*
