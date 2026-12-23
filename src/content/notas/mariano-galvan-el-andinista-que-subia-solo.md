@@ -36,7 +36,7 @@ El primero fue el Lhotse, en 2011. Al año siguiente, el 19 de mayo de 2012, lle
 
 ![Mariano Galván en la cumbre del Everest con los brazos en alto, sosteniendo un cartel](/fotos/galvan-everest.jpg)
 
-*Mariano Galván en la cumbre del Everest, en mayo de 2012.*
+*Mariano Galván en la cumbre del Everest, en mayo de 2012. Foto vía Desnivel.*
 
 En 2013 sumó el Gasherbrum I y el Gasherbrum II, en Pakistán. En julio de 2015 fue al K2, pero la montaña estaba llena de expediciones comerciales fijando cuerdas y cambió de objetivo. Subió solo el Broad Peak, siguiendo la ruta normal hasta el campo 3 y después la línea que había abierto el mexicano Carlos Carsolio en 1994, en un ataque de 52 horas.
 
@@ -48,7 +48,7 @@ En el Dhaulagiri Galván coincidió con el vasco Alberto Zerain, uno de los hima
 
 ![Mariano Galván y Alberto Zerain abrazados en un campamento base](/fotos/galvan-zerain.jpg)
 
-*Mariano Galván junto a Alberto Zerain en un campamento base.*
+*Mariano Galván junto a Alberto Zerain en un campamento base. Foto vía Desnivel.*
 
 En otoño de 2016 fueron al Manaslu para intentar una línea nueva por la cara norte. Armaron un campamento a 6.400 metros, pero cuando volvieron para el ataque final la nieve lo había hecho desaparecer. Buscaron durante dos horas sin encontrar ni la carpa ni el equipo. Zerain decidió no seguir, y Galván lo intentó solo durante varios días, hasta que volvió al campamento base con hambre y sed.
 
