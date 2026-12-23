@@ -34,6 +34,10 @@ Mientras trabajaba como guía, Galván empezó a viajar al Himalaya y al Karakó
 
 El primero fue el Lhotse, en 2011. Al año siguiente, el 19 de mayo de 2012, llegó a la cumbre del Everest sin oxígeno, sin sherpas y sin compañeros. Era el segundo argentino en lograrlo, después de Heber Oroña en 1999. "El estilo que uno utiliza para subir es más importante que la cumbre en sí", dijo después.
 
+![Mariano Galván en la cumbre del Everest con los brazos en alto, sosteniendo un cartel](/fotos/galvan-everest.jpg)
+
+*Mariano Galván en la cumbre del Everest, en mayo de 2012.*
+
 En 2013 sumó el Gasherbrum I y el Gasherbrum II, en Pakistán. En julio de 2015 fue al K2, pero la montaña estaba llena de expediciones comerciales fijando cuerdas y cambió de objetivo. Subió solo el Broad Peak, siguiendo la ruta normal hasta el campo 3 y después la línea que había abierto el mexicano Carlos Carsolio en 1994, en un ataque de 52 horas.
 
 En 2016 llegaron dos más, ya junto a quien sería su compañero de cordada. El 19 de mayo hizo cumbre en el Dhaulagiri y el 4 de octubre en el Manaslu. Así llegó a siete ochomiles, todos sin oxígeno suplementario. También intentó el Cho Oyu y el K2.
@@ -42,11 +46,15 @@ En 2016 llegaron dos más, ya junto a quien sería su compañero de cordada. El 
 
 En el Dhaulagiri Galván coincidió con el vasco Alberto Zerain, uno de los himalayistas más experimentados de España, casi veinte años mayor que él. Llegaron a la cumbre juntos y de ahí nació una amistad y una forma compartida de entender la montaña, buscando rutas nuevas y poco transitadas.
 
+![Mariano Galván y Alberto Zerain abrazados en un campamento base](/fotos/galvan-zerain.jpg)
+
+*Mariano Galván junto a Alberto Zerain en un campamento base.*
+
+En otoño de 2016 fueron al Manaslu para intentar una línea nueva por la cara norte. Armaron un campamento a 6.400 metros, pero cuando volvieron para el ataque final la nieve lo había hecho desaparecer. Buscaron durante dos horas sin encontrar ni la carpa ni el equipo. Zerain decidió no seguir, y Galván lo intentó solo durante varios días, hasta que volvió al campamento base con hambre y sed.
+
 ![Mariano Galván abrigado dentro de una carpa de altura](/fotos/galvan-carpa.jpg)
 
 *Mariano Galván dentro de la carpa, en una de sus expediciones.*
-
-En otoño de 2016 fueron al Manaslu para intentar una línea nueva por la cara norte. Armaron un campamento a 6.400 metros, pero cuando volvieron para el ataque final la nieve lo había hecho desaparecer. Buscaron durante dos horas sin encontrar ni la carpa ni el equipo. Zerain decidió no seguir, y Galván lo intentó solo durante varios días, hasta que volvió al campamento base con hambre y sed.
 
 No se rindieron. Los dos subieron después por la ruta normal y llegaron a la cumbre el mismo 4 de octubre. Galván lo hizo en un ataque continuo de 48 horas desde el campamento base, y Zerain se lo cruzó en la bajada, cuando él todavía estaba subiendo.
 
