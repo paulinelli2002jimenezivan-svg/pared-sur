@@ -4,11 +4,17 @@ bajada: "Nació frente al mar en Trelew y empezó a escalar a los 25 años. En p
 seccion: historia
 fecha: 2026-12-22T17:55:00-03:00
 autor: "Iván Paulinelli Jimenez"
+portada: /fotos/galvan-altura.jpg
+epigrafe: "Mariano Galván en la montaña."
 destacada: false
 borrador: false
 ---
 
 Mariano Galván nació en 1980 en Trelew, Chubut, a nivel del mar. Durante años la montaña no formó parte de su vida. Buceaba en las playas de su provincia, hacía triatlón, corría, saltaba en paracaídas, volaba en parapente, remaba en kayak y esquiaba. Era un deportista inquieto, de esos que necesitan moverse todo el tiempo, pero nada sabía de cordadas ni de avalanchas.
+
+![Retrato de Mariano Galván con gorra y campera roja](/fotos/galvan-retrato.jpg)
+
+*Mariano Galván.*
 
 A los 25 años dejó todo y se fue a Mendoza. Ahí empezó a escalar y encontró su lugar en las montañas mendocinas, del Cordón del Plata al Aconcagua, donde terminó trabajando como guía profesional de alta montaña. En poco más de diez años pasó de no conocer la montaña a ser uno de los alpinistas más respetados del país.
 
@@ -22,6 +28,10 @@ La marca se mantuvo durante ocho años. Recién en febrero de 2018 el mendocino 
 
 Mientras trabajaba como guía, Galván empezó a viajar al Himalaya y al Karakórum. Su estilo fue siempre el mismo. Sin oxígeno embotellado, casi siempre solo, sin porteadores y lo más liviano posible.
 
+![Mariano Galván con casco revisando su equipo en la montaña](/fotos/galvan-casco.jpg)
+
+*Mariano Galván durante una escalada.*
+
 El primero fue el Lhotse, en 2011. Al año siguiente, el 19 de mayo de 2012, llegó a la cumbre del Everest sin oxígeno, sin sherpas y sin compañeros. Era el segundo argentino en lograrlo, después de Heber Oroña en 1999. "El estilo que uno utiliza para subir es más importante que la cumbre en sí", dijo después.
 
 En 2013 sumó el Gasherbrum I y el Gasherbrum II, en Pakistán. En julio de 2015 fue al K2, pero la montaña estaba llena de expediciones comerciales fijando cuerdas y cambió de objetivo. Subió solo el Broad Peak, siguiendo la ruta normal hasta el campo 3 y después la línea que había abierto el mexicano Carlos Carsolio en 1994, en un ataque de 52 horas.
@@ -31,6 +41,10 @@ En 2016 llegaron dos más, ya junto a quien sería su compañero de cordada. El 
 ## La cordada con Zerain
 
 En el Dhaulagiri Galván coincidió con el vasco Alberto Zerain, uno de los himalayistas más experimentados de España, casi veinte años mayor que él. Llegaron a la cumbre juntos y de ahí nació una amistad y una forma compartida de entender la montaña, buscando rutas nuevas y poco transitadas.
+
+![Mariano Galván abrigado dentro de una carpa de altura](/fotos/galvan-carpa.jpg)
+
+*Mariano Galván dentro de la carpa, en una de sus expediciones.*
 
 En otoño de 2016 fueron al Manaslu para intentar una línea nueva por la cara norte. Armaron un campamento a 6.400 metros, pero cuando volvieron para el ataque final la nieve lo había hecho desaparecer. Buscaron durante dos horas sin encontrar ni la carpa ni el equipo. Zerain decidió no seguir, y Galván lo intentó solo durante varios días, hasta que volvió al campamento base con hambre y sed.
 
