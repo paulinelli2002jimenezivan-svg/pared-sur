@@ -22,6 +22,10 @@ A los 25 años dejó todo y se fue a Mendoza. Ahí empezó a escalar y encontró
 
 El 13 de febrero de 2010 Galván entró solo en la Pared Sur del Aconcagua, una de las grandes paredes del mundo, con casi 3.000 metros de hielo, roca y avalanchas. Subió por la ruta Francesa con la variante Messner y salió en 34 horas, sin parar. Fue el mejor tiempo latinoamericano en esa cara de la montaña.
 
+![Gráfico de la Pared Sur del Aconcagua con la ruta Francesa y la variante Messner marcada desde la base de la pared hasta la cumbre de 6.962 metros](/fotos/galvan-pared-sur-grafico.png)
+
+*La Pared Sur del Aconcagua y la ruta Francesa con la variante Messner, la línea que eligió Galván. Gráfico Pared Sur.*
+
 La marca se mantuvo durante ocho años. Recién en febrero de 2018 el mendocino Felipe Randis la bajó a 31 horas por la misma vía. El récord absoluto sigue siendo del francés Bruno Sourzac, que en 2002 entró y salió de la pared en 22 horas.
 
 ## Siete ochomiles sin oxígeno
