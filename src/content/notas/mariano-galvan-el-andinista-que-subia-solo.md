@@ -1,5 +1,5 @@
 ---
-titulo: "Mariano Galván, el andinista que subía solo"
+titulo: "Mariano Galván, la libertad tiene forma de cumbre"
 bajada: "Nació frente al mar en Trelew y empezó a escalar a los 25 años. En poco más de una década hizo siete ochomiles sin oxígeno, marcó el mejor tiempo latinoamericano en la Pared Sur del Aconcagua y se convirtió en el rescatista al que todos llamaban. La historia de uno de los más grandes montañistas argentinos."
 seccion: historia
 fecha: 2026-12-23T10:00:00-03:00
