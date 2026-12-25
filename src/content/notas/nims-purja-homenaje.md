@@ -4,6 +4,8 @@ bajada: "De un pueblo al pie del Dhaulagiri a las fuerzas especiales británicas
 seccion: historia
 fecha: 2026-12-25T13:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
+portada: /fotos/nims-project-possible.jpg
+epigrafe: "Nims Purja con máscara de oxígeno durante Project Possible. Foto de autor desconocido, difundida en internet."
 destacada: false
 borrador: false
 ---
@@ -17,6 +19,10 @@ Durante sus primeros treinta años la montaña no fue su destino. Su camino era 
 En 2003 entró en la Brigada de Gurkhas del ejército británico, como sus hermanos. En 2009 dio un paso que nadie de su origen había dado. Pasó las pruebas del Special Boat Service, la unidad de fuerzas especiales de la Marina Real, y se convirtió en el primer gurkha en integrarla.
 
 En 2018 la reina Isabel II lo nombró Miembro de la Orden del Imperio Británico. Ese mismo año dejó el ejército para dedicarse por completo a la montaña. Tenía 34 años y un plan que casi todos consideraban imposible.
+
+![Nims Purja en blanco y negro cargando dos piedras sobre los hombros](/fotos/nims-piedras.jpg)
+
+*Nims Purja con su gorra de Nimsdai. Foto de autor desconocido, difundida en internet.*
 
 ## Las primeras cumbres
 
@@ -40,11 +46,19 @@ El 16 de enero de 2021 escribió otra página de la historia. Junto a otros nuev
 
 Más allá de la cumbre, aquel ascenso tuvo un valor simbólico enorme. Durante décadas los sherpas y los montañistas nepalíes habían cargado mochilas y fijado cuerdas para que otros se llevaran la gloria. Esa vez la foto de la cumbre fue toda de ellos. Para muchos en Nepal, Nims cambió la forma en que el mundo miraba a su gente en la montaña.
 
+![Nims Purja arrodillado, con capucha, cuerdas al cuello y un piolet en cada mano](/fotos/nims-piolets.jpg)
+
+*Nims Purja con cuerdas y piolets. Foto de autor desconocido, difundida en internet.*
+
 ## Sin oxígeno
 
 En los años siguientes buscó otro desafío. Volver a subir los catorce ochomiles, esta vez sin oxígeno embotellado. En mayo de 2022 encadenó el Kangchenjunga, el Everest y el Lhotse sin oxígeno en menos de nueve días. El 4 de octubre de 2024 completó la lista sin oxígeno en dos años y cinco meses, la forma más rápida de la historia, y pocos días después se convirtió en el primero en subir los catorce ochomiles y las siete cumbres más altas de los continentes, con oxígeno y sin él.
 
 En 2025 lanzó un nuevo proyecto, completar las dos listas por tercera vez. El 3 de julio de ese año subió el Nanga Parbat, su cumbre número cincuenta en un ochomil. En mayo de 2026 hizo la travesía del Everest al Lhotse sin oxígeno en 13 horas y después subió el Makalu.
+
+![Nims Purja con gorra y anteojos hablando por radio, rodeado de montañas nevadas](/fotos/nims-radio.jpg)
+
+*Nims Purja hablando por radio en la altura. Foto de autor desconocido, difundida en internet.*
 
 ## Una figura que dividió aguas
 
@@ -61,6 +75,10 @@ El jueves 30 de julio una avalancha golpeó a su grupo en la ruta normal, cerca 
 Los rescatistas paquistaníes recuperaron su cuerpo el 1 de agosto, el mismo día en que Elite Exped confirmó la noticia. Desde Nepal, el primer ministro Balendra Shah despidió a los montañistas y destacó que su coraje y su dedicación iban a seguir siendo una inspiración.
 
 ## Lo que deja
+
+![Nims Purja de espaldas frente a las montañas, con un paisaje del Himalaya y banderas de oración tatuado en la espalda](/fotos/nims-tatuaje.jpg)
+
+*Las montañas del Himalaya tatuadas en la espalda de Nims Purja. Foto de autor desconocido, difundida en internet.*
 
 Nims Purja murió cinco días después de cumplir 43 años, en una montaña que ya había subido. Deja a su esposa, Suchi, una fundación con su nombre y una generación de montañistas nepalíes que aprendió con él que también podía ser protagonista.
 
