@@ -4,8 +4,8 @@ bajada: "De un pueblo al pie del Dhaulagiri a las fuerzas especiales británicas
 seccion: historia
 fecha: 2026-12-25T13:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
-portada: /fotos/nims-project-possible.jpg
-epigrafe: "Nims Purja con máscara de oxígeno durante Project Possible. Foto de autor desconocido, difundida en internet."
+portada: /fotos/nims-cuerda-fija.jpg
+epigrafe: "Nims Purja subiendo por una cuerda fija. Foto de autor desconocido, difundida en internet."
 destacada: false
 borrador: false
 ---
@@ -39,6 +39,10 @@ En julio siguió en Pakistán, con el Nanga Parbat, los dos Gasherbrum, el K2 y 
 En el camino también se detuvo a ayudar. En el Annapurna y en el Kangchenjunga participó en rescates de montañistas en problemas, a más de 8.000 metros, en la zona de la muerte.
 
 La hazaña quedó contada en su libro *Beyond Possible*, de 2020, y en el documental *14 Peaks: Nothing Is Impossible*, que Netflix estrenó en noviembre de 2021 y que lo convirtió en una figura conocida en todo el mundo. En 2023 la noruega Kristin Harila y el nepalí Tenjen Sherpa bajaron su marca a 92 días.
+
+![Nims Purja con máscara de oxígeno subiendo una arista de nieve sobre un mar de nubes al amanecer](/fotos/nims-project-possible.jpg)
+
+*Nims Purja durante Project Possible. Foto de autor desconocido, difundida en internet.*
 
 ## El K2 en invierno
 
