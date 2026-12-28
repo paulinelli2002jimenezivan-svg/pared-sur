@@ -17,17 +17,29 @@ El periodismo de montaña es ese oficio. Contar lo que pasa en lugares donde cas
 
 Elizabeth Hawley nació en Chicago en 1923 y llegó a Katmandú como periodista a comienzos de los años sesenta. Fue corresponsal de la revista *Time* y después de la agencia Reuters. Nunca escaló una montaña del Himalaya, ni siquiera pisó el campo base del Everest. Aun así, durante más de medio siglo fue la persona que más sabía sobre lo que pasaba en las alturas de Nepal.
 
+![Elizabeth Hawley de pie junto a una biblioteca, con una carpeta de papeles en la mano y un fichero abierto](/fotos/hawley-archivo.jpg)
+
+*Elizabeth Hawley entre sus archivos en Katmandú. Foto de autor desconocido, difundida en internet.*
+
 Su método era simple y obsesivo. Entrevistaba a cada expedición antes de salir y después de volver. Preguntaba por la ruta, los horarios, lo que se veía desde la cumbre. Si algo no cerraba, lo anotaba. Edmund Hillary la llamó el Sherlock Holmes del montañismo.
 
 Con esas fichas, junto a Richard Salisbury, armó el Himalayan Database, que el American Alpine Club publicó en 2004. Para muchos montañistas, que Hawley aceptara una cumbre era la única validación que importaba. Murió en Katmandú en 2018, a los 94 años. Su trabajo demostró algo que sigue vigente. En la montaña, como en cualquier otro lugar, el periodismo es también control.
 
 ## La crónica que cambió el Everest
 
-En marzo de 1996 la revista *Outside* mandó a Jon Krakauer a Nepal. El encargo era escribir sobre las expediciones comerciales que llevaban clientes al Everest, un negocio que crecía año a año. Krakauer se sumó como cliente al grupo de Rob Hall, de Adventure Consultants.
+En marzo de 1996 la revista *Outside* mandó a Jon Krakauer a Nepal. El encargo era escribir sobre las expediciones comerciales que llevaban clientes al Everest, un negocio que crecía año a año. Krakauer se sumó como cliente al grupo de Rob Hall, de Adventure Consultants. Ya era un periodista conocido. Ese mismo año había publicado *Hacia rutas salvajes* (*Into the Wild*), sobre Chris McCandless, el joven que murió solo en Alaska.
+
+![Retrato de Jon Krakauer con camisa de jean](/fotos/krakauer-retrato.jpg)
+
+*Jon Krakauer. Foto de autor desconocido, difundida en internet.*
 
 Lo que encontró fue una tragedia. Una tormenta atrapó a varios equipos cerca de la cumbre y murieron ocho personas, entre ellas el propio Hall. Krakauer sobrevivió y entregó su crónica pocas semanas después. Salió en *Outside* en septiembre de ese año, y en 1997 la amplió en el libro *Into Thin Air*, publicado en castellano como *Mal de altura*, que llegó al primer puesto de ventas del *New York Times*.
 
 El libro también muestra los límites del oficio. Krakauer reconoció que en la primera crónica había errores y los corrigió en el libro. Otros protagonistas, como el guía Anatoli Boukreev, discutieron su versión. Esa discusión pública también es periodismo. Treinta años después, en 2026, Krakauer escribió un nuevo prólogo para la reedición del libro, donde repasa cómo cambió la montaña desde entonces.
+
+![Tapa de la edición en inglés de Into the Wild, con una montaña nevada al atardecer](/fotos/into-the-wild-tapa.jpg)
+
+*Tapa de* Into the Wild*, de Jon Krakauer.*
 
 *Into Thin Air* puso sobre la mesa preguntas que todavía se discuten. Quién debe subir al Everest, cuánto vale una cumbre y quién paga los riesgos.
 
