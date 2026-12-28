@@ -2,7 +2,7 @@
 titulo: "Los que bajan para contarla"
 bajada: "Sin alguien que la cuente, una cumbre se pierde en el viento. De Elizabeth Hawley a Jon Krakauer y de Walter Bonatti a Jimmy Chin, por qué el periodismo de montaña importa tanto como la montaña misma."
 seccion: cultura
-fecha: 2026-12-27T17:30:00-03:00
+fecha: 2026-12-28T00:20:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/periodismo-portada-pies.jpg
 destacada: false
