@@ -15,6 +15,10 @@ El periodismo de montaña es ese oficio. Contar lo que pasa en lugares donde cas
 
 ## La mujer que nunca subió y lo sabía todo
 
+![Elizabeth Hawley de joven en blanco y negro, con gorra y botas de agua, parada en un arroyo](/fotos/hawley-joven.jpg)
+
+*Elizabeth Hawley de joven. Foto de autor desconocido, difundida en internet.*
+
 Elizabeth Hawley nació en Chicago en 1923 y llegó a Katmandú como periodista a comienzos de los años sesenta. Fue corresponsal de la revista *Time* y después de la agencia Reuters. Nunca escaló una montaña del Himalaya, ni siquiera pisó el campo base del Everest. Aun así, durante más de medio siglo fue la persona que más sabía sobre lo que pasaba en las alturas de Nepal.
 
 ![Elizabeth Hawley de pie junto a una biblioteca, con una carpeta de papeles en la mano y un fichero abierto](/fotos/hawley-archivo.jpg)
@@ -47,7 +51,15 @@ El libro también muestra los límites del oficio. Krakauer reconoció que en la
 
 Hay historias que solo pueden contar los que estuvieron ahí. En 1985 el inglés Joe Simpson y su compañero Simon Yates hicieron la primera ascensión de la cara oeste del Siula Grande, de 6.344 metros, en la cordillera Huayhuash, en Perú. En el descenso Simpson se rompió una pierna. Yates, sin poder sostenerlo, cortó la cuerda. Simpson sobrevivió y se arrastró durante días hasta el campamento.
 
+![Joe Simpson escalando en la nieve con casco blanco y campera azul](/fotos/simpson-nieve.jpg)
+
+*Joe Simpson en la nieve. Foto de autor desconocido, difundida en internet.*
+
 Primero lo contó en un artículo para la prensa de montaña. En 1988 lo convirtió en *Tocando el vacío*, que ganó el premio Boardman Tasker de literatura de montaña y vendió cerca de dos millones de ejemplares en más de veinte idiomas.
+
+![Joe Simpson sonriente con casco blanco y mochila roja junto a una pared de hielo](/fotos/simpson-casco.jpg)
+
+*Joe Simpson. Foto de autor desconocido, difundida en internet.*
 
 El italiano Walter Bonatti recorrió el camino inverso. En febrero de 1965, después de veinte años en la élite del alpinismo, hizo la primera ascensión invernal en solitario de la cara norte del Cervino. Fue su despedida. Ese mismo año empezó otra vida como reportero y fotógrafo de la revista *Epoca*, y durante años viajó a los lugares más remotos del planeta para contarlos.
 
