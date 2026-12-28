@@ -4,7 +4,7 @@ bajada: "Sin alguien que la cuente, una cumbre se pierde en el viento. De Elizab
 seccion: cultura
 fecha: 2026-12-27T17:30:00-03:00
 autor: "Iván Paulinelli Jimenez"
-portada: /fotos/sobre-mar-de-nubes.jpg
+portada: /fotos/periodismo-portada-pies.jpg
 destacada: false
 borrador: false
 ---
@@ -67,7 +67,15 @@ El italiano Walter Bonatti recorrió el camino inverso. En febrero de 1965, desp
 
 Jimmy Chin nació en 1973 en Minnesota y es escalador, esquiador y fotógrafo de *National Geographic*. Aprendió que una imagen puede contar lo que las palabras no alcanzan, y que para tomarla muchas veces hay que estar colgado al lado del protagonista.
 
-Con su esposa, la directora Elizabeth Chai Vasarhelyi, dirigió *Meru*, sobre su ascenso junto a Conrad Anker y Renan Ozturk a la Aleta de Tiburón, en el Himalaya indio. El documental ganó el premio del público en Sundance en 2015. Después vino *Free Solo*, que siguió a Alex Honnold en su escalada sin cuerda de El Capitán, en Yosemite, y ganó el Oscar al mejor documental.
+![Retrato en blanco y negro de Jimmy Chin sonriendo, con gorra](/fotos/chin-retrato.jpg)
+
+*Jimmy Chin. Foto de autor desconocido, difundida en internet.*
+
+Con su esposa, la directora Elizabeth Chai Vasarhelyi, dirigió *Meru*, sobre su ascenso junto a Conrad Anker y Renan Ozturk a la Aleta de Tiburón, en el Himalaya indio. El documental ganó el premio del público en Sundance en 2015.
+
+![Un montañista con campera naranja sube por una arista de nieve con piolets, frente a picos del Himalaya y el sol de fondo](/fotos/meru-expedicion.jpg)
+
+*La expedición al Meru, en el Himalaya indio. Foto de autor desconocido, difundida en internet.* Después vino *Free Solo*, que siguió a Alex Honnold en su escalada sin cuerda de El Capitán, en Yosemite, y ganó el Oscar al mejor documental.
 
 Antes de filmar, los directores tuvieron que preguntarse algo incómodo. Qué pasaba si Honnold se caía delante de la cámara. Esa duda ética es parte del oficio. Contar la montaña también obliga a pensar qué se muestra, cómo y a qué costo.
 
