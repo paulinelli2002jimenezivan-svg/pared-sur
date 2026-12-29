@@ -18,7 +18,7 @@ Se trata de acondicionar los senderos, sacar obstáculos y bajar el riesgo de ac
 
 *Una caravana de mulas con el Aconcagua de fondo. Foto: Lucas Sbriglio.*
 
-Al frente del trabajo está el veterinario Juan Lucas Sbriglio, coordinador del programa, junto a su equipo y a los guardaparques. También se sumaron arrieros de las empresas que prestan servicio en el parque, como Malku, Grajales, Inka y Vission.
+Al frente del trabajo está Juan Lucas Sbriglio, coordinador del programa, junto a su equipo de veterinarios. También participaron Pablo Perello, jefe del parque, y su equipo de guardaparques. A ellos se sumaron arrieros de las empresas que prestan servicio en el parque, como Malku, Grajales, Inka y Vission.
 
 A fines de noviembre los equipos encabezados por Sbriglio hicieron el trabajo a mano, con picos, palas y barretas, sector por sector. El propio coordinador acompañó a los arrieros arriba de una mula de silla.
 
@@ -52,13 +52,13 @@ En Plaza de Mulas la lógica es la misma. Arrancaron con un animal por arriero y
 
 ## Una aplicación que no deja trabajar a una mula cansada
 
-La otra gran novedad del programa es una aplicación que sigue a cada mula de manera individual. Las empresas tienen que cargar los datos de cada animal antes de usarlo, y los veterinarios los verifican.
+La otra gran novedad del programa es una aplicación que sigue a cada mula de manera individual. Se desarrolló con la ayuda del programador Diego Parma. Las empresas tienen que cargar los datos de cada animal antes de usarlo, y los veterinarios los verifican.
 
 El sistema controla el descanso. Si una mula no cumplió el reposo después de su último viaje, la aplicación no permite anotarla para salir al día siguiente. Los tiempos varían según el destino. Para Plaza de Mulas el descanso mínimo es de 24 horas y para Plaza Argentina, de 48.
 
 Cada mula tiene además su historial, con sus antecedentes de salud, las lesiones y cualquier problema que haya tenido en la montaña. Si los veterinarios le niegan el ingreso a un animal, la aplicación manda un correo automático a la empresa y al veterinario responsable con el motivo. Para volver a trabajar, la empresa tiene que presentar el alta firmada por un veterinario y el equipo debe confirmar que el animal está en condiciones.
 
-Según el programa, desde que se lanzó la aplicación ingresaron unas 2.400 mulas, hoy trabajan alrededor de 550 y se registraron cerca de 2.500 viajes a Confluencia y Plaza de Mulas.
+Según el programa, desde que se lanzó la aplicación ya ingresaron unas 3.000 mulas al parque.
 
 El equipo lo forman seis veterinarios. Cuatro hacen trabajo de campo en turnos de siete días, de a dos, y el resto se ocupa de la parte administrativa.
 
@@ -70,7 +70,7 @@ El arreglo de los senderos se suma a los demás controles que el parque mantiene
 
 *Arrieros herrando una mula. Foto: Lucas Sbriglio.*
 
-Todo esto es parte del reordenamiento del parque que empezó en 2025, después de que varias denuncias por maltrato pusieran a las mulas en el centro de la discusión. Algunos sectores, como la Fundación Cullunche, proponen ir dejando de lado el transporte con animales. Sbriglio advierte que eso afectaría a las familias de arrieros y a la cría de mulas en la provincia.
+Todo esto es parte del reordenamiento del parque que empezó en 2025, después de que varias denuncias por maltrato pusieran a las mulas en el centro de la discusión. Algunos sectores, como la Fundación Cullunche, proponen ir dejando de lado el transporte con animales. Sbriglio advierte que el impacto iría mucho más allá de los arrieros y sus animales. Detrás de cada mula hay una cadena productiva entera, con agricultores que plantan el forraje, veterinarios, corrales y comercios que venden herraduras, transportistas y muchos otros trabajos indirectos que dependen de la actividad.
 
 Mientras tanto, la idea es que la logística del cerro funcione sin que el costo lo paguen los animales. En el Aconcagua las mulas suben casi todo lo que hace falta en los campamentos, y sin ellas la temporada no se puede sostener.
 
