@@ -4,8 +4,8 @@ bajada: "Con picos, palas y barretas, veterinarios, guardaparques y arrieros aco
 seccion: actualidad
 fecha: 2026-12-28T23:50:00-03:00
 autor: "Iván Paulinelli Jimenez"
-portada: /fotos/aconcagua-pared-sur-nubes.jpg
-epigrafe: "La cumbre del Aconcagua asoma entre las nubes. Foto: Iván Paulinelli Jimenez."
+portada: /fotos/mulas-caravana-aconcagua.jpg
+epigrafe: "Una caravana de mulas cargadas avanza con el Aconcagua de fondo. Foto: Lucas Sbriglio."
 destacada: false
 borrador: false
 ---
@@ -18,6 +18,10 @@ Al frente del trabajo está el veterinario Juan Lucas Sbriglio, coordinador del 
 
 A fines de noviembre los equipos encabezados por Sbriglio hicieron el trabajo a mano, con picos, palas y barretas, sector por sector. El propio coordinador acompañó a los arrieros arriba de una mula de silla.
 
+![Un jinete con campera naranja y sombrero sobre una mula, en un filo de piedras con nubes y montañas de fondo](/fotos/mulas-jinete.jpg)
+
+*A lomo de mula en la alta montaña. Foto: Lucas Sbriglio.*
+
 ## Primero el camino, después la carga
 
 En el Aconcagua, cuidar a una mula no empieza en el corral. Empieza en el sendero. Para el programa, el estado del camino pesa tanto como la salud del animal que lo recorre cargado con bolsos, comida y equipo.
@@ -26,11 +30,19 @@ Sbriglio lo plantea así. Revisar a los animales todos los días es necesario, p
 
 El clima también juega. Después de los primeros trabajos, la nieve y el hielo taparon la Cuesta Brava, pasando Playa Ancha, un zigzag de unos 800 metros de desnivel. Las empresas replegaron a su personal y entre 35 y 40 personas, guardaparques incluidos, sacaron piedras a mano para volver a abrir el paso.
 
+![Un hombre con un mate en la mano sostiene un caballo ensillado, con un helicóptero amarillo detrás](/fotos/mulas-caballo-helicoptero.jpg)
+
+*Mate, caballo y helicóptero antes de salir. Foto: Lucas Sbriglio.*
+
 ## De Confluencia a Plaza de Mulas, paso a paso
 
 La apertura va por etapas y con un tope de animales que crece de forma gradual. Cuando terminó el arreglo del sendero a Confluencia, al principio cada arriero pudo entrar con una sola mula de carga. Con el correr de los días el número fue subiendo hasta llegar a cinco, el máximo que fija el Programa de Bienestar Animal.
 
 Después los trabajos siguieron hacia arriba. Primero se habilitó el paso hasta Plaza Colombia y más tarde hasta Plaza de Mulas, el campamento base de la ruta normal.
+
+![Mulas cargadas con bolsos y cajones caminan por un valle de piedras](/fotos/mulas-valle.jpg)
+
+*Mulas cargadas camino a los campamentos. Foto: Lucas Sbriglio.*
 
 En Plaza de Mulas la lógica es la misma. Arrancaron con un animal por arriero y hoy el permiso llega a cuatro. Todavía no se habilitaron los cinco, porque cada ampliación depende de cómo evolucionen las condiciones del camino. Desde el programa aclaran que una apertura puede cambiar de un día para otro y que habilitar una ruta no garantiza que quede abierta toda la temporada. La seguridad de los animales va primero.
 
@@ -49,6 +61,10 @@ El equipo lo forman seis veterinarios. Cuatro hacen trabajo de campo en turnos d
 ## Una cadena de controles
 
 El arreglo de los senderos se suma a los demás controles que el parque mantiene durante toda la temporada. Hay revisiones veterinarias, se controla el peso de las cargas, se respetan los descansos y cada animal está identificado para poder seguir su recorrido.
+
+![Dos arrieros con sombrero hierran una mula](/fotos/mulas-herraje.jpg)
+
+*Arrieros herrando una mula. Foto: Lucas Sbriglio.*
 
 Todo esto es parte del reordenamiento del parque que empezó en 2025, después de que varias denuncias por maltrato pusieran a las mulas en el centro de la discusión. Algunos sectores, como la Fundación Cullunche, proponen ir dejando de lado el transporte con animales. Sbriglio advierte que eso afectaría a las familias de arrieros y a la cría de mulas en la provincia.
 
