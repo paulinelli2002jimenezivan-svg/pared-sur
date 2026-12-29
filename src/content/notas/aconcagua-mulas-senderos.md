@@ -4,8 +4,8 @@ bajada: "Con picos, palas y barretas, veterinarios, guardaparques y arrieros aco
 seccion: actualidad
 fecha: 2026-12-28T23:50:00-03:00
 autor: "Iván Paulinelli Jimenez"
-portada: /fotos/mulas-caravana-aconcagua.jpg
-epigrafe: "Una caravana de mulas cargadas avanza con el Aconcagua de fondo. Foto: Lucas Sbriglio."
+portada: /fotos/horcones-aconcagua.jpg
+epigrafe: "Horcones, la puerta de entrada al Parque Provincial Aconcagua. Foto: Iván Paulinelli Jimenez."
 destacada: false
 borrador: false
 ---
@@ -13,6 +13,10 @@ borrador: false
 El Parque Provincial Aconcagua está haciendo una serie de trabajos en los caminos que van desde Horcones hasta Plaza de Mulas. El objetivo es mejorar el paso de los animales de carga que, temporada tras temporada, suben el equipo de miles de montañistas. Las tareas forman parte de las acciones preventivas del Programa de Bienestar Animal, que depende del Ministerio de Energía y Ambiente de Mendoza.
 
 Se trata de acondicionar los senderos, sacar obstáculos y bajar el riesgo de accidentes y lesiones en los tramos que llevan a los distintos campamentos del cerro.
+
+![Una caravana de mulas cargadas y arrieros con camperas rojas avanza por el sendero con el Aconcagua de fondo](/fotos/mulas-caravana-aconcagua.jpg)
+
+*Una caravana de mulas con el Aconcagua de fondo. Foto: Lucas Sbriglio.*
 
 Al frente del trabajo está el veterinario Juan Lucas Sbriglio, coordinador del programa, junto a su equipo y a los guardaparques. También se sumaron arrieros de las empresas que prestan servicio en el parque, como Malku, Grajales, Inka y Vission.
 
