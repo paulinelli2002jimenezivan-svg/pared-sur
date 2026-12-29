@@ -2,7 +2,7 @@
 titulo: "El Parque Aconcagua pone el foco en las mulas y mejora sus senderos"
 bajada: "Con picos, palas y barretas, veterinarios, guardaparques y arrieros acondicionaron los caminos entre Horcones y Plaza de Mulas. La apertura es gradual y una aplicación controla el descanso y la salud de cada animal."
 seccion: actualidad
-fecha: 2026-12-29T00:05:00-03:00
+fecha: 2026-12-28T23:50:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/aconcagua-pared-sur-nubes.jpg
 epigrafe: "La cumbre del Aconcagua asoma entre las nubes. Foto: Iván Paulinelli Jimenez."
