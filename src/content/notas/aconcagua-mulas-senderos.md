@@ -2,7 +2,7 @@
 titulo: "El Parque Aconcagua pone el foco en las mulas y mejora sus senderos"
 bajada: "Con picos, palas y barretas, veterinarios, guardaparques y arrieros acondicionaron los caminos entre Horcones y Plaza de Mulas. La apertura es gradual y una aplicación controla el descanso y la salud de cada animal."
 seccion: actualidad
-fecha: 2026-12-29T23:00:00-03:00
+fecha: 2026-12-29T11:20:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/horcones-aconcagua.jpg
 epigrafe: "Horcones, la puerta de entrada al Parque Provincial Aconcagua. Foto: Iván Paulinelli Jimenez."
