@@ -74,4 +74,4 @@ Todo esto es parte del reordenamiento del parque que empezó en 2025, después d
 
 Mientras tanto, la idea es que la logística del cerro funcione sin que el costo lo paguen los animales. En el Aconcagua las mulas suben casi todo lo que hace falta en los campamentos, y sin ellas la temporada no se puede sostener.
 
-*Fuentes. Sitio Andino y Gobierno de Mendoza.*
+*Fuentes. Lucas Sbriglio, coordinador del Programa de Bienestar Animal, y Gobierno de Mendoza.*
