@@ -16,6 +16,10 @@ No hace falta una plataforma paga para ver buen cine de montaña. Las marcas y p
 
 *The North Face · 2025 · 67 minutos*
 
+![Escalera fija sobre roca y nieve en el K2](/fotos/doc-k2.jpg)
+
+*Imagen del documental, The North Face.*
+
 El francés Benjamin Védrines ya había batido el récord de velocidad en el Broad Peak sin oxígeno cuando fue por el del K2, la segunda montaña más alta del mundo con 8.611 metros. En 2022 no lo logró y casi no vuelve para contarlo.
 
 En 2024 regresó al Karakórum. Esperó 40 días una ventana de buen tiempo y subió el K2 sin oxígeno embotellado en 10 horas, 59 minutos y 59 segundos, un récord.
@@ -31,6 +35,10 @@ La película, dirigida por David Arnaud y Hugo Clouzeau, cuenta ese ascenso pero
 ## Lhotse
 
 *The North Face · 2019 · 23 minutos*
+
+![Dos montañistas sobre una roca frente a las montañas nevadas del Himalaya](/fotos/doc-lhotse.jpg)
+
+*Imagen del documental, The North Face.*
 
 El 30 de septiembre de 2018, Hilaree Nelson y Jim Morrison hicieron algo que nadie había logrado. Subieron al Lhotse, la cuarta montaña más alta del mundo con 8.516 metros, y bajaron esquiando desde la cumbre.
 
@@ -48,6 +56,10 @@ Verlo hoy tiene otro peso. Nelson murió en 2022 en una avalancha, y Morrison te
 
 *The North Face · 2021 · 25 minutos*
 
+![Dos escaladores en una fisura de una gran pared de granito vista desde arriba](/fotos/doc-todo-cambia.jpg)
+
+*Imagen del documental, The North Face.*
+
 Facundo Langbehn es uno de los escaladores más fuertes de Chile. En 2017 fue el primer chileno en encadenar un búlder de grado V15, The Nest, en Red Rocks, Estados Unidos.
 
 En este documental sale a buscar algunas de las escaladas más difíciles de Sudamérica. La película muestra lo que significa vivir para una disciplina y adaptarse a todo lo que cambia alrededor, las condiciones, las temporadas y hasta el tipo de escalada.
@@ -62,6 +74,10 @@ En este documental sale a buscar algunas de las escaladas más difíciles de Sud
 
 *Patagonia Films · 2026 · 30 minutos*
 
+![Un escalador con casco sube por el granito de Cochamó](/fotos/doc-cochamo.jpg)
+
+*Imagen del documental, Patagonia Films.*
+
 El valle de Cochamó, en la región chilena de Los Lagos, tiene paredes de granito de hasta 1.000 metros y más de 200 vías. Por eso muchos lo llaman el Yosemite de Sudamérica.
 
 El documental sigue a un grupo de escaladores que abre una vía nueva mientras una comunidad pelea por salvar su valle. Esa pelea tuvo final feliz. Una campaña impulsada desde Chile juntó más de 78 millones de dólares y compró el fundo Puchegüín, de 133.000 hectáreas, para protegerlo para siempre.
@@ -75,6 +91,10 @@ El documental sigue a un grupo de escaladores que abre una vía nueva mientras u
 ## Royal Flush
 
 *Bau Grego · 2026 · 38 minutos*
+
+![Tres escaladores en una fisura de la pared de granito del Fitz Roy](/fotos/doc-royal-flush.jpg)
+
+*Imagen del documental, Bau Grego.*
 
 Bauti Gregorini y los hermanos Tomás y Pedro Odell suben una línea histórica en la cara este del Fitz Roy. Son 1.250 metros de pared y 43 largos en uno de los cerros más difíciles de la Patagonia.
 
