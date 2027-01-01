@@ -1,6 +1,6 @@
 ---
 titulo: "Cinco documentales de montaña para ver gratis"
-bajada: "Esquí desde la cumbre de un ochomil, un escalador chileno detrás de la dificultad, un valle que se salvó y una nueva generación argentina en el Fitz Roy. Están completos en YouTube y se ven en una tarde."
+bajada: "Un récord en el K2, esquí desde la cumbre de un ochomil, un escalador chileno detrás de la dificultad, un valle que se salvó y una nueva generación argentina en el Fitz Roy. Están completos en YouTube y se ven en una tarde."
 seccion: cultura
 fecha: 2027-01-01T19:30:00-03:00
 autor: "Iván Paulinelli Jimenez"
@@ -11,6 +11,22 @@ borrador: false
 ---
 
 No hace falta una plataforma paga para ver buen cine de montaña. Las marcas y productoras del mundo outdoor suben cada año documentales completos a YouTube, muchos de ellos premiados en festivales. Elegimos cinco para ver en una tarde, con el mate al lado y sin gastar un peso.
+
+## K2 Chasing Shadows
+
+*The North Face · 2025 · 67 minutos*
+
+El francés Benjamin Védrines ya había batido el récord de velocidad en el Broad Peak sin oxígeno cuando fue por el del K2, la segunda montaña más alta del mundo con 8.611 metros. En 2022 no lo logró y casi no vuelve para contarlo.
+
+En 2024 regresó al Karakórum. Esperó 40 días una ventana de buen tiempo y subió el K2 sin oxígeno embotellado en 10 horas, 59 minutos y 59 segundos, un récord.
+
+La película, dirigida por David Arnaud y Hugo Clouzeau, cuenta ese ascenso pero sobre todo lo que pasa en la cabeza de un alpinista que siempre quiere más. Aparecen además Conrad Anker y material de archivo de Reinhold Messner y Walter Bonatti. Después de recorrer festivales, The North Face la subió completa a YouTube en febrero de 2026.
+
+**Miralo si** te preguntás qué empuja a alguien a subir cada vez más rápido.
+
+<div class="video-nota"><iframe src="https://www.youtube-nocookie.com/embed/k_lv6-bKOHU" title="K2 Chasing Shadows" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+[Ver en YouTube](https://youtu.be/k_lv6-bKOHU)
 
 ## Lhotse
 
@@ -24,9 +40,9 @@ Verlo hoy tiene otro peso. Nelson murió en 2022 en una avalancha, y Morrison te
 
 **Miralo si** tenés poco tiempo y querés quedarte sin aire.
 
-![Dos esquiadores en una arista frente a las montañas nevadas del Himalaya](/fotos/doc-lhotse.jpg)
+<div class="video-nota"><iframe src="https://www.youtube-nocookie.com/embed/wPXSFVruIHI" title="Lhotse" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-*Imagen del documental, The North Face.*
+[Ver en YouTube](https://youtu.be/wPXSFVruIHI)
 
 ## Todo cambia
 
@@ -38,23 +54,23 @@ En este documental sale a buscar algunas de las escaladas más difíciles de Sud
 
 **Miralo si** tenés un proyecto que no te sale.
 
-![Dos escaladores en una fisura de una gran pared de granito vista desde arriba](/fotos/doc-todo-cambia.jpg)
+<div class="video-nota"><iframe src="https://www.youtube-nocookie.com/embed/59ZhCLT-gD8" title="Todo Cambia" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-*Imagen del documental, The North Face.*
+[Ver en YouTube](https://youtu.be/59ZhCLT-gD8)
 
-## Cochamó
+## Cada granito cuenta
 
 *Patagonia Films · 2026 · 30 minutos*
 
-El valle de Cochamó, en la región de Los Lagos, en Chile, tiene paredes de granito de hasta 1.000 metros y más de 200 vías.
+El valle de Cochamó, en la región chilena de Los Lagos, tiene paredes de granito de hasta 1.000 metros y más de 200 vías. Por eso muchos lo llaman el Yosemite de Sudamérica.
 
-El documental cuenta cómo una comunidad de escaladores, vecinos y organizaciones logró proteger el valle para siempre, con la compra del fundo Puchegüín, de 133.000 hectáreas. Combina imágenes de las paredes con las voces de la gente que vive ahí.
+El documental sigue a un grupo de escaladores que abre una vía nueva mientras una comunidad pelea por salvar su valle. Esa pelea tuvo final feliz. Una campaña impulsada desde Chile juntó más de 78 millones de dólares y compró el fundo Puchegüín, de 133.000 hectáreas, para protegerlo para siempre.
 
 **Miralo si** creés que la montaña también se defiende.
 
-![Una escaladora con casco sube por una placa de granito rodeada de bosque](/fotos/doc-cochamo.jpg)
+<div class="video-nota"><iframe src="https://www.youtube-nocookie.com/embed/2Of9KKIsB88" title="Cada Granito Cuenta" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-*Imagen del documental, Patagonia Films.*
+[Ver en YouTube](https://youtu.be/2Of9KKIsB88)
 
 ## Royal Flush
 
@@ -66,12 +82,12 @@ Es la película ideal para conocer a la nueva generación de escaladores argenti
 
 **Miralo si** querés conocer a la nueva generación argentina.
 
-![Dos escaladores en una fisura de la gran pared de granito del Fitz Roy](/fotos/doc-royal-flush.jpg)
+<div class="video-nota"><iframe src="https://www.youtube-nocookie.com/embed/zp1jduBMDYc" title="Royal Flush" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-*Imagen del documental, Bau Grego.*
+[Ver en YouTube](https://youtu.be/zp1jduBMDYc)
 
 ## ¿Cuál falta en la lista?
 
 Seguro te quedaste pensando en alguno. Dejalo en los comentarios de nuestras redes y armamos la segunda parte con sus recomendaciones. Y si tenés grupo de montaña, mandáselo y elijan uno para esta noche.
 
-*Fuentes. The North Face, Gripped, Escalando y Patagonia Films.*
+*Fuentes. The North Face, Mountainfilm, Explorersweb, Lacrux, Gripped, Escalando, Emol y Patagonia Films.*
