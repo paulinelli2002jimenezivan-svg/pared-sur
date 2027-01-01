@@ -4,8 +4,8 @@ bajada: "Un récord en el K2, esquí desde la cumbre de un ochomil, un escalador
 seccion: cultura
 fecha: 2027-01-01T19:30:00-03:00
 autor: "Iván Paulinelli Jimenez"
-portada: /fotos/doc-lhotse.jpg
-epigrafe: "Imagen del documental Lhotse, de The North Face."
+portada: /fotos/doc-portada-cresta.jpg
+epigrafe: "Foto de autor desconocido, difundida en internet."
 destacada: false
 borrador: false
 ---
