@@ -16,7 +16,7 @@ No hace falta una plataforma paga para ver buen cine de montaña. Las marcas y p
 
 *The North Face · 2019 · 23 minutos*
 
-El 30 de septiembre de 2018, Hilaree Nelson y Jim Morrison hicieron algo que nadie había logrado. Subieron al Lhotse, la cuarta montaña más alta del mundo con 8.516 metros, y bajaron esquiando desde la cumbre. Fueron unos 2.100 metros de descenso por el corredor del Lhotse y la cara del Lhotse, una de las líneas de esquí más codiciadas del Himalaya.
+El 30 de septiembre de 2018, Hilaree Nelson y Jim Morrison hicieron algo que nadie había logrado. Subieron al Lhotse, la cuarta montaña más alta del mundo con 8.516 metros, y bajaron esquiando desde la cumbre.
 
 El documental sigue la preparación de la pareja y el día de la cumbre, pero también muestra lo que hay detrás, dos deportistas que además son padres y que deciden arriesgarlo todo por una línea.
 
@@ -46,7 +46,7 @@ En este documental sale a buscar algunas de las escaladas más difíciles de Sud
 
 *Patagonia Films · 2026 · 30 minutos*
 
-El valle de Cochamó, en la región de Los Lagos, en Chile, tiene paredes de granito de hasta 1.000 metros y más de 200 vías. Muchos lo consideran la mejor zona de escalada en grandes paredes de Sudamérica, y el estadounidense Tommy Caldwell lo comparó con Yosemite por la calidad de su roca.
+El valle de Cochamó, en la región de Los Lagos, en Chile, tiene paredes de granito de hasta 1.000 metros y más de 200 vías.
 
 El documental cuenta cómo una comunidad de escaladores, vecinos y organizaciones logró proteger el valle para siempre, con la compra del fundo Puchegüín, de 133.000 hectáreas. Combina imágenes de las paredes con las voces de la gente que vive ahí.
 
@@ -74,4 +74,4 @@ Es la película ideal para conocer a la nueva generación de escaladores argenti
 
 Seguro te quedaste pensando en alguno. Dejalo en los comentarios de nuestras redes y armamos la segunda parte con sus recomendaciones. Y si tenés grupo de montaña, mandáselo y elijan uno para esta noche.
 
-*Fuentes. The North Face, National Geographic, Banff Centre, Gripped, Escalando, Patagonia Films y Lacrux.*
+*Fuentes. The North Face, Gripped, Escalando y Patagonia Films.*
