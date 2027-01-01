@@ -2,7 +2,7 @@
 titulo: "Cinco documentales de montaña para ver gratis"
 bajada: "Un récord en el K2, esquí desde la cumbre de un ochomil, un escalador chileno detrás de la dificultad, un valle que se salvó y una nueva generación argentina en el Fitz Roy. Están completos en YouTube y se ven en una tarde."
 seccion: cultura
-fecha: 2027-01-01T19:30:00-03:00
+fecha: 2027-01-04T14:00:00-03:00
 autor: "Iván Paulinelli Jimenez"
 portada: /fotos/doc-portada-cresta.jpg
 epigrafe: "Foto de autor desconocido, difundida en internet."
